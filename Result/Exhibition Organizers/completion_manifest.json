@@ -97,6 +97,9 @@
       "extracted_file_name": "guangzhou_design_week_2026_exhibitors.csv"
     },
     {
+      "event_name": "SIGGRAPH Asia 2026",
+      "status": "Agent Extraction",
+      "extracted_file_name": "siggraph_asia_2026_exhibitors.csv"
       "event_name": "GITEX GLOBAL 2026",
       "status": "Agent Extraction",
       "extracted_file_name": "gitex_global_2026_exhibitors.csv"
