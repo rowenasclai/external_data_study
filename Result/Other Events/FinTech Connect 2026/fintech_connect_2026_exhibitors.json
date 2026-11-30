@@ -1,0 +1,3022 @@
+{
+  "source_url": "https://www.fintechconnect.com/exhibitors",
+  "reported_total": 376,
+  "field_order": [
+    "exhibitor_id",
+    "company_name",
+    "stand",
+    "detail_page_url",
+    "source_url",
+    "source_position"
+  ],
+  "records": [
+    {
+      "exhibitor_id": "4522",
+      "company_name": "11:FS",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/11fs",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=0-9",
+      "source_position": "1"
+    },
+    {
+      "exhibitor_id": "4721",
+      "company_name": "1FS Wealth",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/1fs-wealth",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=0-9",
+      "source_position": "2"
+    },
+    {
+      "exhibitor_id": "2455",
+      "company_name": "2i Testing",
+      "stand": "F31",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/2i-testing",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=0-9",
+      "source_position": "3"
+    },
+    {
+      "exhibitor_id": "4529",
+      "company_name": "3AI",
+      "stand": "S12",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/3ai",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=0-9",
+      "source_position": "4"
+    },
+    {
+      "exhibitor_id": "2454",
+      "company_name": "7Security GmbH",
+      "stand": "F65",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/7security-gmbh",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=0-9",
+      "source_position": "5"
+    },
+    {
+      "exhibitor_id": "882",
+      "company_name": "A Hole Lotta Love",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitor-list-main/solana-foundation",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "6"
+    },
+    {
+      "exhibitor_id": "864",
+      "company_name": "ABM Crypto",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/abm-crypto",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "7"
+    },
+    {
+      "exhibitor_id": "7739",
+      "company_name": "Adclear",
+      "stand": "H18",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/adclear-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "8"
+    },
+    {
+      "exhibitor_id": "7030",
+      "company_name": "Advai",
+      "stand": "F22",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/advai-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "9"
+    },
+    {
+      "exhibitor_id": "4149",
+      "company_name": "Aglide",
+      "stand": "G26",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/aglide",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "10"
+    },
+    {
+      "exhibitor_id": "7090",
+      "company_name": "Agyn",
+      "stand": "H8",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/agyn",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "11"
+    },
+    {
+      "exhibitor_id": "1352",
+      "company_name": "AI & Partners",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ai-partners-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "12"
+    },
+    {
+      "exhibitor_id": "2249",
+      "company_name": "AI & Partners",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ai-partners-zoj4",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "13"
+    },
+    {
+      "exhibitor_id": "1351",
+      "company_name": "AI Tools Network",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ai-tools-network-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "14"
+    },
+    {
+      "exhibitor_id": "2736",
+      "company_name": "AI Tools Network",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ai-tools-network-ok8h",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "15"
+    },
+    {
+      "exhibitor_id": "3457",
+      "company_name": "Aiven UK Ltd",
+      "stand": "G76",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/aiven-uk",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "16"
+    },
+    {
+      "exhibitor_id": "7949",
+      "company_name": "Akkuro",
+      "stand": "G50",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/akkuro",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "17"
+    },
+    {
+      "exhibitor_id": "3480",
+      "company_name": "Alhuda CIBE",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/alhuda-cibe",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "18"
+    },
+    {
+      "exhibitor_id": "866",
+      "company_name": "Allied Biscuit",
+      "stand": "E93",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/allied-biscuit",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "19"
+    },
+    {
+      "exhibitor_id": "7742",
+      "company_name": "Alloy",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/alloy",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "20"
+    },
+    {
+      "exhibitor_id": "7287",
+      "company_name": "Alloy",
+      "stand": "C22",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/jennifer-chew",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "21"
+    },
+    {
+      "exhibitor_id": "7746",
+      "company_name": "allpay cards",
+      "stand": "C54",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/allpay-cards",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "22"
+    },
+    {
+      "exhibitor_id": "9043",
+      "company_name": "allpay Ltd",
+      "stand": "C56",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/allpay-ltd",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "23"
+    },
+    {
+      "exhibitor_id": "8466",
+      "company_name": "Alty",
+      "stand": "C40",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/alty",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "24"
+    },
+    {
+      "exhibitor_id": "3791",
+      "company_name": "Ambar CLoud Ltd",
+      "stand": "E45",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ambar-cloud",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "25"
+    },
+    {
+      "exhibitor_id": "867",
+      "company_name": "AMBCrypto",
+      "stand": "H159",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ambcrypto",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "26"
+    },
+    {
+      "exhibitor_id": "2396",
+      "company_name": "Arc Europe",
+      "stand": "F40",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/arc-europe",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "27"
+    },
+    {
+      "exhibitor_id": "1323",
+      "company_name": "Arva AI",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/arva-ai",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "28"
+    },
+    {
+      "exhibitor_id": "8534",
+      "company_name": "AstroFinance",
+      "stand": "H22",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/astrofinance-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "29"
+    },
+    {
+      "exhibitor_id": "4242",
+      "company_name": "AstroFinance",
+      "stand": "S8",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/astrofinance",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "30"
+    },
+    {
+      "exhibitor_id": "869",
+      "company_name": "Atlantic Northern",
+      "stand": "F123",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitor-list-main/atlantic-northern",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "31"
+    },
+    {
+      "exhibitor_id": "8460",
+      "company_name": "AttackIQ",
+      "stand": "D22",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/attackiq",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "32"
+    },
+    {
+      "exhibitor_id": "8981",
+      "company_name": "Avert Intelligence",
+      "stand": "F54",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/avert-intelligence",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "33"
+    },
+    {
+      "exhibitor_id": "9005",
+      "company_name": "AWS",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/aws",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "34"
+    },
+    {
+      "exhibitor_id": "4210",
+      "company_name": "Axendi",
+      "stand": "C13",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/axendi",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "35"
+    },
+    {
+      "exhibitor_id": "870",
+      "company_name": "Axis Chemical Co.",
+      "stand": "E96, D77",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/axis-chemical-co",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=A",
+      "source_position": "36"
+    },
+    {
+      "exhibitor_id": "1309",
+      "company_name": "B4B",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/b4b",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "37"
+    },
+    {
+      "exhibitor_id": "4753",
+      "company_name": "Backbase",
+      "stand": "G78",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/backbase-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "38"
+    },
+    {
+      "exhibitor_id": "3573",
+      "company_name": "Bank Of London",
+      "stand": "B20",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bank-london",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "39"
+    },
+    {
+      "exhibitor_id": "1354",
+      "company_name": "Banking and Payments Bulletin",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/banking-payments-bulletin",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "40"
+    },
+    {
+      "exhibitor_id": "1355",
+      "company_name": "Banking CIO Outlook",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/banking-cio-outlook",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "41"
+    },
+    {
+      "exhibitor_id": "871",
+      "company_name": "Barrytron",
+      "stand": "E83",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/barrytron",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "42"
+    },
+    {
+      "exhibitor_id": "7738",
+      "company_name": "BAT Software",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bat-software-2",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "43"
+    },
+    {
+      "exhibitor_id": "7255",
+      "company_name": "BAT Software",
+      "stand": "H20",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bat-software-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "44"
+    },
+    {
+      "exhibitor_id": "6646",
+      "company_name": "Betcomply",
+      "stand": "G30",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/betcomply",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "45"
+    },
+    {
+      "exhibitor_id": "1320",
+      "company_name": "Betoola",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/betoola",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "46"
+    },
+    {
+      "exhibitor_id": "1356",
+      "company_name": "Biometric Update",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/biometric-update",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "47"
+    },
+    {
+      "exhibitor_id": "1357",
+      "company_name": "Bitcoinist",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bitcoinist",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "48"
+    },
+    {
+      "exhibitor_id": "7467",
+      "company_name": "Bitint",
+      "stand": "H36",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bitint",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "49"
+    },
+    {
+      "exhibitor_id": "872",
+      "company_name": "Blammo",
+      "stand": "I182",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/blammo",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "50"
+    },
+    {
+      "exhibitor_id": "4230",
+      "company_name": "Block Tides",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/block-tides",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "51"
+    },
+    {
+      "exhibitor_id": "3795",
+      "company_name": "Blockaid",
+      "stand": "G35",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/blockaid-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "52"
+    },
+    {
+      "exhibitor_id": "873",
+      "company_name": "Bluth Company",
+      "stand": "B02",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bluth-company",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "53"
+    },
+    {
+      "exhibitor_id": "1358",
+      "company_name": "Bobsguide",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bobsguide",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "54"
+    },
+    {
+      "exhibitor_id": "4725",
+      "company_name": "Bottomline",
+      "stand": "B72",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bottomline",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "55"
+    },
+    {
+      "exhibitor_id": "1360",
+      "company_name": "Brave New Coin",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/brave-new-coin",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "56"
+    },
+    {
+      "exhibitor_id": "4237",
+      "company_name": "Brickken Solutions S.L",
+      "stand": "H24",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/brickken-solutions-sl",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "57"
+    },
+    {
+      "exhibitor_id": "1588",
+      "company_name": "BV Apryse Software",
+      "stand": "G61",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bv-apryse-software",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "58"
+    },
+    {
+      "exhibitor_id": "7686",
+      "company_name": "BVNK",
+      "stand": "H40",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/bvnk-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=B",
+      "source_position": "59"
+    },
+    {
+      "exhibitor_id": "4200",
+      "company_name": "C4SEC",
+      "stand": "S9",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/c4sec",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "60"
+    },
+    {
+      "exhibitor_id": "3889",
+      "company_name": "Calcom Software",
+      "stand": "S7",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/calcom-software",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "61"
+    },
+    {
+      "exhibitor_id": "6693",
+      "company_name": "Camunda",
+      "stand": "H58",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/camunda-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "62"
+    },
+    {
+      "exhibitor_id": "2239",
+      "company_name": "Candour Identity",
+      "stand": "G33",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/candour-identity",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "63"
+    },
+    {
+      "exhibitor_id": "4635",
+      "company_name": "Cashflows",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cashflows",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "64"
+    },
+    {
+      "exhibitor_id": "7182",
+      "company_name": "categorica.io",
+      "stand": "H6",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/categoricaio",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "65"
+    },
+    {
+      "exhibitor_id": "1359",
+      "company_name": "CEO Outlook Magazine",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ceo-outlook-magazine",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "66"
+    },
+    {
+      "exhibitor_id": "1463",
+      "company_name": "CFE Cert",
+      "stand": "D50",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cfe-cert",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "67"
+    },
+    {
+      "exhibitor_id": "1301",
+      "company_name": "CFE Certification",
+      "stand": "D50",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cfe-certification",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "68"
+    },
+    {
+      "exhibitor_id": "1895",
+      "company_name": "Cifas",
+      "stand": "F10",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cifas",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "69"
+    },
+    {
+      "exhibitor_id": "4518",
+      "company_name": "Ciklum",
+      "stand": "G42",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ciklum",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "70"
+    },
+    {
+      "exhibitor_id": "1362",
+      "company_name": "CIO Applications",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cio-applications",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "71"
+    },
+    {
+      "exhibitor_id": "1361",
+      "company_name": "CIO Coverage",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cio-coverage",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "72"
+    },
+    {
+      "exhibitor_id": "1363",
+      "company_name": "CIO Review",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cio-review",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "73"
+    },
+    {
+      "exhibitor_id": "2452",
+      "company_name": "CIOCoverage",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ciocoverage",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "74"
+    },
+    {
+      "exhibitor_id": "6694",
+      "company_name": "Circit",
+      "stand": "C44",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/circit-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "75"
+    },
+    {
+      "exhibitor_id": "2646",
+      "company_name": "ClearBank",
+      "stand": "E62",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/clear-bank",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "76"
+    },
+    {
+      "exhibitor_id": "4831",
+      "company_name": "Cloud Gateway Ltd.",
+      "stand": "B34",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cloud-gateway-",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "77"
+    },
+    {
+      "exhibitor_id": "4208",
+      "company_name": "Club Satoshi",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/club-satoshi",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "78"
+    },
+    {
+      "exhibitor_id": "1643",
+      "company_name": "Codat",
+      "stand": "D62",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/codat",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "79"
+    },
+    {
+      "exhibitor_id": "1367",
+      "company_name": "Coin Gape",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/coin-gape",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "80"
+    },
+    {
+      "exhibitor_id": "3485",
+      "company_name": "Coin.Pedia",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/coinpedia-i0j6",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "81"
+    },
+    {
+      "exhibitor_id": "1364",
+      "company_name": "Coinfea",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/coinfea",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "82"
+    },
+    {
+      "exhibitor_id": "3576",
+      "company_name": "CoinGabbar",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/coin-gabbar",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "83"
+    },
+    {
+      "exhibitor_id": "4521",
+      "company_name": "CoinGeek",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/coingeek",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "84"
+    },
+    {
+      "exhibitor_id": "2462",
+      "company_name": "CoinNewsSpan",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/coinnewsspan",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "85"
+    },
+    {
+      "exhibitor_id": "1366",
+      "company_name": "Coinpedia",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/coinpedia-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "86"
+    },
+    {
+      "exhibitor_id": "4229",
+      "company_name": "CoinPedia",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/coinpedia",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "87"
+    },
+    {
+      "exhibitor_id": "4538",
+      "company_name": "ComplyCube",
+      "stand": "S17",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/complycube",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "88"
+    },
+    {
+      "exhibitor_id": "8138",
+      "company_name": "Consolidocs Limited",
+      "stand": "H2",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/consolidocs-limited-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "89"
+    },
+    {
+      "exhibitor_id": "6647",
+      "company_name": "Contentful",
+      "stand": "E25",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/contentful",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "90"
+    },
+    {
+      "exhibitor_id": "8535",
+      "company_name": "Corporate Traveller",
+      "stand": "D52",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/corporate-traveller",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "91"
+    },
+    {
+      "exhibitor_id": "4874",
+      "company_name": "Corridorly",
+      "stand": "F13",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/corridorly",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "92"
+    },
+    {
+      "exhibitor_id": "1319",
+      "company_name": "Covecta",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/covecta",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "93"
+    },
+    {
+      "exhibitor_id": "1324",
+      "company_name": "CrowdTransfer",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/crowdtransfer",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "94"
+    },
+    {
+      "exhibitor_id": "2733",
+      "company_name": "crypto.news",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptonews",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "95"
+    },
+    {
+      "exhibitor_id": "4240",
+      "company_name": "CryptoBrowser",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptobrowser",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "96"
+    },
+    {
+      "exhibitor_id": "1368",
+      "company_name": "Cryptoken Media",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptoken-media",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "97"
+    },
+    {
+      "exhibitor_id": "4231",
+      "company_name": "CryptoMondays London",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptomondays-london",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "98"
+    },
+    {
+      "exhibitor_id": "2461",
+      "company_name": "CryptoMoonPress",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptomoonpress",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "99"
+    },
+    {
+      "exhibitor_id": "1369",
+      "company_name": "CryptoNewsZ",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptonewsz-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "100"
+    },
+    {
+      "exhibitor_id": "2457",
+      "company_name": "CryptoNewsZ",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptonewsz-w79b",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "101"
+    },
+    {
+      "exhibitor_id": "1370",
+      "company_name": "Cryptopolitan",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptopolitan",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "102"
+    },
+    {
+      "exhibitor_id": "8581",
+      "company_name": "CryptoSoft Ltd.",
+      "stand": "E6",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptosoft-ltd",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "103"
+    },
+    {
+      "exhibitor_id": "6649",
+      "company_name": "Cryptsoft",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cryptsoft",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "104"
+    },
+    {
+      "exhibitor_id": "1371",
+      "company_name": "CrytoRunner",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/crytorunner",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "105"
+    },
+    {
+      "exhibitor_id": "8193",
+      "company_name": "Curiosity Software",
+      "stand": "H54",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/curiosity-software",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "106"
+    },
+    {
+      "exhibitor_id": "6650",
+      "company_name": "Cyndicate Club",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/cyndicate-club",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=C",
+      "source_position": "107"
+    },
+    {
+      "exhibitor_id": "1896",
+      "company_name": "DaMoney",
+      "stand": "S6",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/damoney-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "108"
+    },
+    {
+      "exhibitor_id": "1465",
+      "company_name": "DashDevs",
+      "stand": "G82",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/dashdevs-ur3v",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "109"
+    },
+    {
+      "exhibitor_id": "4745",
+      "company_name": "DataWollett",
+      "stand": "B32",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/datawollett",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "110"
+    },
+    {
+      "exhibitor_id": "3467",
+      "company_name": "Datox",
+      "stand": "F58",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/datox",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "111"
+    },
+    {
+      "exhibitor_id": "1321",
+      "company_name": "Decisimo",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/decisimo",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "112"
+    },
+    {
+      "exhibitor_id": "1374",
+      "company_name": "Defidraft",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/defidraft",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "113"
+    },
+    {
+      "exhibitor_id": "4872",
+      "company_name": "Deus X Pay",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/deus-x-pay",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "114"
+    },
+    {
+      "exhibitor_id": "2734",
+      "company_name": "DevITjobs",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/devitjobs-162d",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "115"
+    },
+    {
+      "exhibitor_id": "1375",
+      "company_name": "Digital Monetary",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/digital-monetary",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "116"
+    },
+    {
+      "exhibitor_id": "1322",
+      "company_name": "Doshi",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/doshi",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "117"
+    },
+    {
+      "exhibitor_id": "4835",
+      "company_name": "Dow Jones",
+      "stand": "G28",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/dow-jones",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "118"
+    },
+    {
+      "exhibitor_id": "1372",
+      "company_name": "DroomDroom",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/droomdroom",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "119"
+    },
+    {
+      "exhibitor_id": "7681",
+      "company_name": "Druid AI",
+      "stand": "G52",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/druid-ai-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "120"
+    },
+    {
+      "exhibitor_id": "8388",
+      "company_name": "Dust",
+      "stand": "H72",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/dust",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=D",
+      "source_position": "121"
+    },
+    {
+      "exhibitor_id": "7253",
+      "company_name": "Edge Hound",
+      "stand": "E55",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/edge-hound-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "122"
+    },
+    {
+      "exhibitor_id": "7571",
+      "company_name": "Edge Networks (UK) Ltd",
+      "stand": "H42",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/edge-networks-uk-ltd",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "123"
+    },
+    {
+      "exhibitor_id": "1376",
+      "company_name": "eFinancial Careers",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/efinancial-careers",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "124"
+    },
+    {
+      "exhibitor_id": "8459",
+      "company_name": "Eickhorn Solutions",
+      "stand": "E60",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/eickhorn-solutions",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "125"
+    },
+    {
+      "exhibitor_id": "1306",
+      "company_name": "Eigen Technologies",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/eigen-technologies",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "126"
+    },
+    {
+      "exhibitor_id": "4196",
+      "company_name": "Eleos Life",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/eleos-life",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "127"
+    },
+    {
+      "exhibitor_id": "9002",
+      "company_name": "EmberX",
+      "stand": "E53",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/emberx",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "128"
+    },
+    {
+      "exhibitor_id": "4723",
+      "company_name": "ENTER",
+      "stand": "S18",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/enter",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "129"
+    },
+    {
+      "exhibitor_id": "1325",
+      "company_name": "Evo Next",
+      "stand": "E49",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/evo-next",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "130"
+    },
+    {
+      "exhibitor_id": "1326",
+      "company_name": "EYD",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/eyd",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=E",
+      "source_position": "131"
+    },
+    {
+      "exhibitor_id": "3286",
+      "company_name": "Family Office Magazine",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/family-office-magazine",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "132"
+    },
+    {
+      "exhibitor_id": "8139",
+      "company_name": "Fastly",
+      "stand": "B38",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fastly",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "133"
+    },
+    {
+      "exhibitor_id": "8456",
+      "company_name": "FCX Technologies",
+      "stand": "E70",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fcx-technologies",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "134"
+    },
+    {
+      "exhibitor_id": "9004",
+      "company_name": "Fin.Tech Marketing Community",
+      "stand": "F28",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-marketing-community",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "135"
+    },
+    {
+      "exhibitor_id": "6553",
+      "company_name": "Fin.Tech Marketing Community (FMC)",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-marketing-community-fmc",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "136"
+    },
+    {
+      "exhibitor_id": "8873",
+      "company_name": "Finance Unlocked",
+      "stand": "H56",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/finance-unlocked",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "137"
+    },
+    {
+      "exhibitor_id": "1311",
+      "company_name": "FinanceMalta",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/financemalta",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "138"
+    },
+    {
+      "exhibitor_id": "1377",
+      "company_name": "FinanceWire",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/financewire",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "139"
+    },
+    {
+      "exhibitor_id": "1379",
+      "company_name": "Financial IT",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/financial-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "140"
+    },
+    {
+      "exhibitor_id": "4499",
+      "company_name": "Financial IT",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/financial-x1v8",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "141"
+    },
+    {
+      "exhibitor_id": "3452",
+      "company_name": "Financial Services Review",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/financial-services-review",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "142"
+    },
+    {
+      "exhibitor_id": "8988",
+      "company_name": "Finbridge Global",
+      "stand": "B24",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/finbridge-global",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "143"
+    },
+    {
+      "exhibitor_id": "1380",
+      "company_name": "Finder",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/finder",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "144"
+    },
+    {
+      "exhibitor_id": "7074",
+      "company_name": "FINHUB GROUP HOLDINGS LTD",
+      "stand": "D48",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/finhub-group-holdings-ltd",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "145"
+    },
+    {
+      "exhibitor_id": "6720",
+      "company_name": "Finnick Legal",
+      "stand": "H66",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/finnick-legal",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "146"
+    },
+    {
+      "exhibitor_id": "4552",
+      "company_name": "Finnulate AI",
+      "stand": "E66",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/finnulate-ai",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "147"
+    },
+    {
+      "exhibitor_id": "1381",
+      "company_name": "FinTech Boost Up",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-boost-up",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "148"
+    },
+    {
+      "exhibitor_id": "3520",
+      "company_name": "FinTech BoostUP",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-boostup",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "149"
+    },
+    {
+      "exhibitor_id": "1348",
+      "company_name": "FinTech Circle",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-circle-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "150"
+    },
+    {
+      "exhibitor_id": "4546",
+      "company_name": "FINTECH Circle",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-circle",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "151"
+    },
+    {
+      "exhibitor_id": "1378",
+      "company_name": "FinTech Finance News",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-finance-news-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "152"
+    },
+    {
+      "exhibitor_id": "4520",
+      "company_name": "FinTech Finance News",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-finance-news",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "153"
+    },
+    {
+      "exhibitor_id": "1329",
+      "company_name": "Fintech Fringe",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-fringe-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "154"
+    },
+    {
+      "exhibitor_id": "4748",
+      "company_name": "Fintech Fringe",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-fringe-ed15",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "155"
+    },
+    {
+      "exhibitor_id": "8372",
+      "company_name": "Fintech futures",
+      "stand": "H14",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-futures",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "156"
+    },
+    {
+      "exhibitor_id": "3481",
+      "company_name": "Fintech Growth Insider",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-growth-insider",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "157"
+    },
+    {
+      "exhibitor_id": "4582",
+      "company_name": "FinTech Magazine",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-magazine",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "158"
+    },
+    {
+      "exhibitor_id": "7181",
+      "company_name": "FinTech North",
+      "stand": "C26",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-north",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "159"
+    },
+    {
+      "exhibitor_id": "8531",
+      "company_name": "FinTech North",
+      "stand": "C26",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-north-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "160"
+    },
+    {
+      "exhibitor_id": "1312",
+      "company_name": "Fintech Power 50",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-power-50",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "161"
+    },
+    {
+      "exhibitor_id": "2732",
+      "company_name": "FinTech Scotland",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-scotland",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "162"
+    },
+    {
+      "exhibitor_id": "3649",
+      "company_name": "FinTech Strategy",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-strategy-2djt",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "163"
+    },
+    {
+      "exhibitor_id": "1385",
+      "company_name": "FinTech Strategy",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-strategy-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "164"
+    },
+    {
+      "exhibitor_id": "3288",
+      "company_name": "FinTech Wales",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-wales",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "165"
+    },
+    {
+      "exhibitor_id": "7562",
+      "company_name": "Fintech Wrap Up",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-wrap-up",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "166"
+    },
+    {
+      "exhibitor_id": "4038",
+      "company_name": "Fintua",
+      "stand": "F22",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintua",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "167"
+    },
+    {
+      "exhibitor_id": "6695",
+      "company_name": "First Mile Labs",
+      "stand": "B10",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/first-mile-labs-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "168"
+    },
+    {
+      "exhibitor_id": "8991",
+      "company_name": "Forte Group",
+      "stand": "G30",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/forte-group",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "169"
+    },
+    {
+      "exhibitor_id": "1308",
+      "company_name": "Freemarket",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/freemarket",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "170"
+    },
+    {
+      "exhibitor_id": "1384",
+      "company_name": "FSTech",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fstech",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "171"
+    },
+    {
+      "exhibitor_id": "1303",
+      "company_name": "FT Professional",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ft-professional-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "172"
+    },
+    {
+      "exhibitor_id": "1464",
+      "company_name": "FT Professional",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ft-professional-4nig",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "173"
+    },
+    {
+      "exhibitor_id": "1327",
+      "company_name": "Fume & Fume X AG",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fume-fume-x-ag",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=F",
+      "source_position": "174"
+    },
+    {
+      "exhibitor_id": "1383",
+      "company_name": "Gazet International",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/gazet-international",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "175"
+    },
+    {
+      "exhibitor_id": "1313",
+      "company_name": "GetPica",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/getpica",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "176"
+    },
+    {
+      "exhibitor_id": "1314",
+      "company_name": "Giant iTab",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/giant-itab",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "177"
+    },
+    {
+      "exhibitor_id": "7854",
+      "company_name": "Gigamon & Vizst Technology",
+      "stand": "H16",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/gigamon-vizst-technology",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "178"
+    },
+    {
+      "exhibitor_id": "4018",
+      "company_name": "Gitlab",
+      "stand": "G30",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/gitlab",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "179"
+    },
+    {
+      "exhibitor_id": "1386",
+      "company_name": "Global Tech Connect",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/global-tech-connect",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "180"
+    },
+    {
+      "exhibitor_id": "4209",
+      "company_name": "Globawise",
+      "stand": "G34",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/globawise",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "181"
+    },
+    {
+      "exhibitor_id": "9032",
+      "company_name": "GMFRENS",
+      "stand": "G40",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/gmfrens",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "182"
+    },
+    {
+      "exhibitor_id": "6691",
+      "company_name": "Gosar",
+      "stand": "E12",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/gosar-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "183"
+    },
+    {
+      "exhibitor_id": "3574",
+      "company_name": "Gradient Labs",
+      "stand": "G79",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/gradient-labs",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "184"
+    },
+    {
+      "exhibitor_id": "8467",
+      "company_name": "GTN",
+      "stand": "H34",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/gtn",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "185"
+    },
+    {
+      "exhibitor_id": "6697",
+      "company_name": "Guardsquare",
+      "stand": "G22",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/guardsquare-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=G",
+      "source_position": "186"
+    },
+    {
+      "exhibitor_id": "7523",
+      "company_name": "Haast",
+      "stand": "H30",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/haast",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=H",
+      "source_position": "187"
+    },
+    {
+      "exhibitor_id": "1297",
+      "company_name": "Handwave",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/handwave",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=H",
+      "source_position": "188"
+    },
+    {
+      "exhibitor_id": "1350",
+      "company_name": "Harrington Starr",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/harringtonstarr",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=H",
+      "source_position": "189"
+    },
+    {
+      "exhibitor_id": "8541",
+      "company_name": "Harrington Starr",
+      "stand": "H70",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/harrington-starr-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=H",
+      "source_position": "190"
+    },
+    {
+      "exhibitor_id": "6684",
+      "company_name": "Heritage Vault",
+      "stand": "E24",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/heritage-vault-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=H",
+      "source_position": "191"
+    },
+    {
+      "exhibitor_id": "4238",
+      "company_name": "Hive.io",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/hiveio",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=H",
+      "source_position": "192"
+    },
+    {
+      "exhibitor_id": "874",
+      "company_name": "HP",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/hp",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=H",
+      "source_position": "193"
+    },
+    {
+      "exhibitor_id": "1331",
+      "company_name": "Hypt GmbH",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/hypt-gmbh",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=H",
+      "source_position": "194"
+    },
+    {
+      "exhibitor_id": "8992",
+      "company_name": "IBISWorld",
+      "stand": "C42",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ibisworld",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "195"
+    },
+    {
+      "exhibitor_id": "1387",
+      "company_name": "IBS Intelligence",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ibs-intelligence",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "196"
+    },
+    {
+      "exhibitor_id": "2315",
+      "company_name": "ICOHOLDER",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/icoholder-5n5b",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "197"
+    },
+    {
+      "exhibitor_id": "1388",
+      "company_name": "ICOHOLDER",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/icoholder-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "198"
+    },
+    {
+      "exhibitor_id": "8461",
+      "company_name": "IDnow GmbH",
+      "stand": "B40",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/idnow-gmbh",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "199"
+    },
+    {
+      "exhibitor_id": "1315",
+      "company_name": "Impact Fundry",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/impact-fundry",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "200"
+    },
+    {
+      "exhibitor_id": "6699",
+      "company_name": "IN REBUS LTD",
+      "stand": "E51",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/in-rebus-ltd",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "201"
+    },
+    {
+      "exhibitor_id": "7737",
+      "company_name": "IN REBUS Ltd.",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/in-rebus-ltd-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "202"
+    },
+    {
+      "exhibitor_id": "4548",
+      "company_name": "Incrypted",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/incrypted",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "203"
+    },
+    {
+      "exhibitor_id": "8465",
+      "company_name": "Infrasoft Technologies Limited",
+      "stand": "B4",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/infrasoft-technologies-limited",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "204"
+    },
+    {
+      "exhibitor_id": "2607",
+      "company_name": "Innovate Finance",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/innovate-finance",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "205"
+    },
+    {
+      "exhibitor_id": "4554",
+      "company_name": "Inovat",
+      "stand": "S11",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/inovat",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "206"
+    },
+    {
+      "exhibitor_id": "4633",
+      "company_name": "Insearch Consulting",
+      "stand": "F29",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/insearch-consulting",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "207"
+    },
+    {
+      "exhibitor_id": "6818",
+      "company_name": "Insightful Technology",
+      "stand": "H26",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/insightful-technology-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "208"
+    },
+    {
+      "exhibitor_id": "1390",
+      "company_name": "International Buisness Times UK",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/international-buisness-times-uk",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "209"
+    },
+    {
+      "exhibitor_id": "1330",
+      "company_name": "Intrepid Fox",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/intrepid-fox",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "210"
+    },
+    {
+      "exhibitor_id": "4722",
+      "company_name": "Inveniam",
+      "stand": "G52",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/inveniam",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "211"
+    },
+    {
+      "exhibitor_id": "1333",
+      "company_name": "Invest Connect Marketplace LTD",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/invest-connect-marketplace",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "212"
+    },
+    {
+      "exhibitor_id": "4724",
+      "company_name": "Invest in Nottingham",
+      "stand": "F37",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/invest-nottingham",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "213"
+    },
+    {
+      "exhibitor_id": "3575",
+      "company_name": "Investa",
+      "stand": "S5",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/investa",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "214"
+    },
+    {
+      "exhibitor_id": "875",
+      "company_name": "io Associates",
+      "stand": "F28",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/io-associates",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "215"
+    },
+    {
+      "exhibitor_id": "8919",
+      "company_name": "iO Associates",
+      "stand": "E62",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/io-associates-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "216"
+    },
+    {
+      "exhibitor_id": "1389",
+      "company_name": "IoD Finance and FinTech Group",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/iod-finance-fintech-group",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "217"
+    },
+    {
+      "exhibitor_id": "7750",
+      "company_name": "ITUTI Limited",
+      "stand": "H64",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ituti-limited",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=I",
+      "source_position": "218"
+    },
+    {
+      "exhibitor_id": "8542",
+      "company_name": "Jensten Insurance Brokers",
+      "stand": "C34",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/jensten-insurance-brokers",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=J",
+      "source_position": "219"
+    },
+    {
+      "exhibitor_id": "3891",
+      "company_name": "Jifiti",
+      "stand": "F33",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/jifiti",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=J",
+      "source_position": "220"
+    },
+    {
+      "exhibitor_id": "1305",
+      "company_name": "Jumio",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/jumio",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=J",
+      "source_position": "221"
+    },
+    {
+      "exhibitor_id": "3569",
+      "company_name": "JustMe",
+      "stand": "F10",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/justme",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=J",
+      "source_position": "222"
+    },
+    {
+      "exhibitor_id": "7568",
+      "company_name": "Kalipso",
+      "stand": "C30",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/kalipso-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "223"
+    },
+    {
+      "exhibitor_id": "7114",
+      "company_name": "Karavel",
+      "stand": "C20",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/karavel",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "224"
+    },
+    {
+      "exhibitor_id": "4234",
+      "company_name": "KASPA",
+      "stand": "G50",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/kaspa",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "225"
+    },
+    {
+      "exhibitor_id": "4235",
+      "company_name": "Kaspa Foundation",
+      "stand": "G50",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/kaspa-foundation",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "226"
+    },
+    {
+      "exhibitor_id": "1332",
+      "company_name": "Kasparund AG",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/kasparund-ag",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "227"
+    },
+    {
+      "exhibitor_id": "1335",
+      "company_name": "Kemiex AG",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/kemiex-ag",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "228"
+    },
+    {
+      "exhibitor_id": "6685",
+      "company_name": "KEW DATA",
+      "stand": "E11",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/kew-data-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "229"
+    },
+    {
+      "exhibitor_id": "1395",
+      "company_name": "Key Difference Wire",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/key-difference-wire",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "230"
+    },
+    {
+      "exhibitor_id": "1304",
+      "company_name": "Keyless",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/keyless",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "231"
+    },
+    {
+      "exhibitor_id": "4571",
+      "company_name": "Kiya AI",
+      "stand": "B4",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/kiya-ai",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "232"
+    },
+    {
+      "exhibitor_id": "4569",
+      "company_name": "Know Your Dosh",
+      "stand": "G72",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/know-dosh",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "233"
+    },
+    {
+      "exhibitor_id": "7254",
+      "company_name": "Kyte",
+      "stand": "E16",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/kyte",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=K",
+      "source_position": "234"
+    },
+    {
+      "exhibitor_id": "8538",
+      "company_name": "Lambert Labs",
+      "stand": "C24",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/lambert-labs",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=L",
+      "source_position": "235"
+    },
+    {
+      "exhibitor_id": "4869",
+      "company_name": "Level39",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/level39",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=L",
+      "source_position": "236"
+    },
+    {
+      "exhibitor_id": "6910",
+      "company_name": "LogicLogicMagic",
+      "stand": "G20",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/logiclogicmagic-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=L",
+      "source_position": "237"
+    },
+    {
+      "exhibitor_id": "1347",
+      "company_name": "London & Partners",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/london-partners-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=L",
+      "source_position": "238"
+    },
+    {
+      "exhibitor_id": "2385",
+      "company_name": "London & Partners",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/london-partners-84ax",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=L",
+      "source_position": "239"
+    },
+    {
+      "exhibitor_id": "1316",
+      "company_name": "Maarkaz",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/maarkaz",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "240"
+    },
+    {
+      "exhibitor_id": "8389",
+      "company_name": "Maayan Payments Ltd",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/maayan-payments-ltd",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "241"
+    },
+    {
+      "exhibitor_id": "1317",
+      "company_name": "Mason Advisory",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/mason-advisory",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "242"
+    },
+    {
+      "exhibitor_id": "1334",
+      "company_name": "MicroQuant",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/microquant",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "243"
+    },
+    {
+      "exhibitor_id": "876",
+      "company_name": "Midnight",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/midnight",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "244"
+    },
+    {
+      "exhibitor_id": "7249",
+      "company_name": "Mitek",
+      "stand": "F24",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/mitek-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "245"
+    },
+    {
+      "exhibitor_id": "8872",
+      "company_name": "Mixpanel",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/mixpanel",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "246"
+    },
+    {
+      "exhibitor_id": "1392",
+      "company_name": "Mobey Forum",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/mobey-forum-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "247"
+    },
+    {
+      "exhibitor_id": "4500",
+      "company_name": "Mobey Forum",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/mobey-forum-syo1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "248"
+    },
+    {
+      "exhibitor_id": "3887",
+      "company_name": "Monday.com",
+      "stand": "J60",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/mondaycom",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "249"
+    },
+    {
+      "exhibitor_id": "4873",
+      "company_name": "Monee Fintech Ltd",
+      "stand": "D59",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/monee-fintech",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "250"
+    },
+    {
+      "exhibitor_id": "8855",
+      "company_name": "Money Ready",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/money-ready",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "251"
+    },
+    {
+      "exhibitor_id": "1336",
+      "company_name": "Money to the Masses",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/money-masses",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "252"
+    },
+    {
+      "exhibitor_id": "7286",
+      "company_name": "Moorwand",
+      "stand": "B32",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/moorwand-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "253"
+    },
+    {
+      "exhibitor_id": "8402",
+      "company_name": "MoroSystems",
+      "stand": "C52",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/morosystems",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "254"
+    },
+    {
+      "exhibitor_id": "7730",
+      "company_name": "MQube",
+      "stand": "G56",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/mqube",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "255"
+    },
+    {
+      "exhibitor_id": "8540",
+      "company_name": "MQube",
+      "stand": "G56",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/mqube-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=M",
+      "source_position": "256"
+    },
+    {
+      "exhibitor_id": "8963",
+      "company_name": "NameCoinNews",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/namecoinnews",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=N",
+      "source_position": "257"
+    },
+    {
+      "exhibitor_id": "4013",
+      "company_name": "Narrative",
+      "stand": "S10",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/narrative",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=N",
+      "source_position": "258"
+    },
+    {
+      "exhibitor_id": "7289",
+      "company_name": "NETinfo",
+      "stand": "H62",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/netinfo",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=N",
+      "source_position": "259"
+    },
+    {
+      "exhibitor_id": "1391",
+      "company_name": "NewsBTC",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/newsbtc",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=N",
+      "source_position": "260"
+    },
+    {
+      "exhibitor_id": "4630",
+      "company_name": "Nextunicorn Ltd",
+      "stand": "B4",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/nextunicorn",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=N",
+      "source_position": "261"
+    },
+    {
+      "exhibitor_id": "6658",
+      "company_name": "Nezora",
+      "stand": "H52",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/nezora",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=N",
+      "source_position": "262"
+    },
+    {
+      "exhibitor_id": "6700",
+      "company_name": "Nomain Oy",
+      "stand": "H60",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/nomain-oy",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=N",
+      "source_position": "263"
+    },
+    {
+      "exhibitor_id": "7903",
+      "company_name": "Nordic Fintech Week",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/nordic-fintech-week",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=N",
+      "source_position": "264"
+    },
+    {
+      "exhibitor_id": "7978",
+      "company_name": "Oblira OOD",
+      "stand": "F20",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/oblira-ood",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=O",
+      "source_position": "265"
+    },
+    {
+      "exhibitor_id": "6662",
+      "company_name": "OnChain Labs",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/onchain-labs",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=O",
+      "source_position": "266"
+    },
+    {
+      "exhibitor_id": "3445",
+      "company_name": "One Zero Bank",
+      "stand": "F63",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/one-zero-bank",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=O",
+      "source_position": "267"
+    },
+    {
+      "exhibitor_id": "4570",
+      "company_name": "ONEPLAN",
+      "stand": "G25",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/oneplan",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=O",
+      "source_position": "268"
+    },
+    {
+      "exhibitor_id": "7093",
+      "company_name": "Onky.ai LTD",
+      "stand": "H4",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/onkyai-ltd",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=O",
+      "source_position": "269"
+    },
+    {
+      "exhibitor_id": "2636",
+      "company_name": "OPL",
+      "stand": "G70",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/oplinnovate",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=O",
+      "source_position": "270"
+    },
+    {
+      "exhibitor_id": "8911",
+      "company_name": "Osome",
+      "stand": "E22",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/osome-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=O",
+      "source_position": "271"
+    },
+    {
+      "exhibitor_id": "9023",
+      "company_name": "Oxford University Press",
+      "stand": "B22",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/oxford-university-press",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=O",
+      "source_position": "272"
+    },
+    {
+      "exhibitor_id": "877",
+      "company_name": "Pairpoint by Vodafone IoT",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/pairpoint-vodafone-iot",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "273"
+    },
+    {
+      "exhibitor_id": "6689",
+      "company_name": "Palark",
+      "stand": "F18",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/palark-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "274"
+    },
+    {
+      "exhibitor_id": "4836",
+      "company_name": "Panaxeo",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/panaxeo",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "275"
+    },
+    {
+      "exhibitor_id": "3469",
+      "company_name": "Payall Payment Systems",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/payall-payment-systems",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "276"
+    },
+    {
+      "exhibitor_id": "4833",
+      "company_name": "PensionPay",
+      "stand": "C50",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/pensionpay",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "277"
+    },
+    {
+      "exhibitor_id": "1396",
+      "company_name": "PEVCTech",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/pevctech",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "278"
+    },
+    {
+      "exhibitor_id": "7979",
+      "company_name": "Planda AI",
+      "stand": "E14",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/plandaai-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "279"
+    },
+    {
+      "exhibitor_id": "3793",
+      "company_name": "Pleo Technologies",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/pleo-technologies",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "280"
+    },
+    {
+      "exhibitor_id": "4747",
+      "company_name": "Pometry",
+      "stand": "D60",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/pometry",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "281"
+    },
+    {
+      "exhibitor_id": "1393",
+      "company_name": "Portugal FinTech",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/portugal-fintech",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "282"
+    },
+    {
+      "exhibitor_id": "4530",
+      "company_name": "Profylr",
+      "stand": "S20",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/profylr",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "283"
+    },
+    {
+      "exhibitor_id": "878",
+      "company_name": "Propchain",
+      "stand": "G40",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/propchain",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "284"
+    },
+    {
+      "exhibitor_id": "879",
+      "company_name": "Pyth Network",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/pyth-network",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=P",
+      "source_position": "285"
+    },
+    {
+      "exhibitor_id": "1394",
+      "company_name": "Qubit Labs",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/qubit-labs",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=Q",
+      "source_position": "286"
+    },
+    {
+      "exhibitor_id": "1337",
+      "company_name": "Quetri",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/quetri",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=Q",
+      "source_position": "287"
+    },
+    {
+      "exhibitor_id": "7359",
+      "company_name": "R34DY",
+      "stand": "E21",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/r34dy",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=R",
+      "source_position": "288"
+    },
+    {
+      "exhibitor_id": "8390",
+      "company_name": "Realta",
+      "stand": "E52",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/realta",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=R",
+      "source_position": "289"
+    },
+    {
+      "exhibitor_id": "7573",
+      "company_name": "Recenso Services",
+      "stand": "D46",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/recenso-services-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=R",
+      "source_position": "290"
+    },
+    {
+      "exhibitor_id": "8987",
+      "company_name": "Red Hat, Inc.",
+      "stand": "D20",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/red-hat-inc",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=R",
+      "source_position": "291"
+    },
+    {
+      "exhibitor_id": "1338",
+      "company_name": "Relai AG",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/relai-ag",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=R",
+      "source_position": "292"
+    },
+    {
+      "exhibitor_id": "1339",
+      "company_name": "Riskwolf AG",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/riskwolf-ag",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=R",
+      "source_position": "293"
+    },
+    {
+      "exhibitor_id": "6946",
+      "company_name": "Riyzo",
+      "stand": "E15",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/riyzo-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=R",
+      "source_position": "294"
+    },
+    {
+      "exhibitor_id": "8463",
+      "company_name": "Rulemapping Group GmbH",
+      "stand": "E23",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/rulemapping-group-gmbh",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=R",
+      "source_position": "295"
+    },
+    {
+      "exhibitor_id": "4232",
+      "company_name": "RWA.io",
+      "stand": "G37",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/rwaio",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=R",
+      "source_position": "296"
+    },
+    {
+      "exhibitor_id": "8207",
+      "company_name": "Sage",
+      "stand": "E64",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/sage",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "297"
+    },
+    {
+      "exhibitor_id": "1298",
+      "company_name": "Sage Group PLC",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/sage-group-plc",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "298"
+    },
+    {
+      "exhibitor_id": "8990",
+      "company_name": "SAP Concur | NTT DATA Business Solutions",
+      "stand": "E54",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/sap-concur-ntt-data-business-solutions",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "299"
+    },
+    {
+      "exhibitor_id": "8208",
+      "company_name": "Scorechain",
+      "stand": "H32",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/scorechain",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "300"
+    },
+    {
+      "exhibitor_id": "1340",
+      "company_name": "sea.dev",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/seadev",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "301"
+    },
+    {
+      "exhibitor_id": "6666",
+      "company_name": "SecuroQ",
+      "stand": "E10",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/securoq",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "302"
+    },
+    {
+      "exhibitor_id": "4746",
+      "company_name": "Sedric",
+      "stand": "G20",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/sedric",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "303"
+    },
+    {
+      "exhibitor_id": "6698",
+      "company_name": "Sends",
+      "stand": "D30",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/sends-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "304"
+    },
+    {
+      "exhibitor_id": "7261",
+      "company_name": "Serene",
+      "stand": "E4",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/serene",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "305"
+    },
+    {
+      "exhibitor_id": "1341",
+      "company_name": "Setle",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/setle",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "306"
+    },
+    {
+      "exhibitor_id": "1397",
+      "company_name": "Shift Open Finance",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/shift-open-finance",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "307"
+    },
+    {
+      "exhibitor_id": "8909",
+      "company_name": "Simba",
+      "stand": "G32",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/simba",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "308"
+    },
+    {
+      "exhibitor_id": "6687",
+      "company_name": "Sinpex",
+      "stand": "G24",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/sinpex-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "309"
+    },
+    {
+      "exhibitor_id": "1345",
+      "company_name": "SkyPartner",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/skypartner",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "310"
+    },
+    {
+      "exhibitor_id": "1398",
+      "company_name": "SmartMoneyMatch",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/smartmoneymatch-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "311"
+    },
+    {
+      "exhibitor_id": "3484",
+      "company_name": "SmartMoneyMatch",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/smartmoneymatch-j15j",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "312"
+    },
+    {
+      "exhibitor_id": "1344",
+      "company_name": "SmartPurse Switzerland GmbH",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/smartpurse-switzerland-gmbh",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "313"
+    },
+    {
+      "exhibitor_id": "6686",
+      "company_name": "Smarty",
+      "stand": "G44",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/smarty-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "314"
+    },
+    {
+      "exhibitor_id": "4871",
+      "company_name": "Smile IT Solutions",
+      "stand": "A20",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/smile-solutions",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "315"
+    },
+    {
+      "exhibitor_id": "1466",
+      "company_name": "Snowball72",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/snowball72",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "316"
+    },
+    {
+      "exhibitor_id": "1399",
+      "company_name": "Social Capital Markets",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/social-capital-markets",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "317"
+    },
+    {
+      "exhibitor_id": "8576",
+      "company_name": "Sokin",
+      "stand": "D50",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/sokin",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "318"
+    },
+    {
+      "exhibitor_id": "881",
+      "company_name": "Solana Foundation",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/solana-foundation",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "319"
+    },
+    {
+      "exhibitor_id": "8458",
+      "company_name": "Solas Compliance",
+      "stand": "H44",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/solas-compliance-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "320"
+    },
+    {
+      "exhibitor_id": "883",
+      "company_name": "Sonic Labs",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/sonic-labs",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "321"
+    },
+    {
+      "exhibitor_id": "8856",
+      "company_name": "Spiko.io",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/spikoio",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "322"
+    },
+    {
+      "exhibitor_id": "6692",
+      "company_name": "Sterling",
+      "stand": "D34",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/sterling-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "323"
+    },
+    {
+      "exhibitor_id": "4198",
+      "company_name": "SupraFin",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/suprafin",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "324"
+    },
+    {
+      "exhibitor_id": "1299",
+      "company_name": "Swift",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/swift",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "325"
+    },
+    {
+      "exhibitor_id": "8857",
+      "company_name": "Swiss Finance and Technology Association",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/swiss-finance-technology-association",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=S",
+      "source_position": "326"
+    },
+    {
+      "exhibitor_id": "8457",
+      "company_name": "Tabr",
+      "stand": "E66",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/tabr",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "327"
+    },
+    {
+      "exhibitor_id": "7748",
+      "company_name": "Tag Systems",
+      "stand": "H60",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/tag-systems-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "328"
+    },
+    {
+      "exhibitor_id": "4726",
+      "company_name": "Tapaya",
+      "stand": "A62",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/tapaya",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "329"
+    },
+    {
+      "exhibitor_id": "1307",
+      "company_name": "Tapix",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/tapix",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "330"
+    },
+    {
+      "exhibitor_id": "1349",
+      "company_name": "Tech London Advocates",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/tech-london-advocates",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "331"
+    },
+    {
+      "exhibitor_id": "7098",
+      "company_name": "Tech Mahindra",
+      "stand": "G54",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/tech-mahindra",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "332"
+    },
+    {
+      "exhibitor_id": "7028",
+      "company_name": "Telehouse International Corporation of Europe Limited",
+      "stand": "F48",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/telehouse-international-corporation-of-europe-limited",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "333"
+    },
+    {
+      "exhibitor_id": "7565",
+      "company_name": "Telosforge",
+      "stand": "F50",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/telosforge-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "334"
+    },
+    {
+      "exhibitor_id": "1300",
+      "company_name": "Thales Group (Solution and payment for banking by Thales)",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/thales-group-solution-payment-banking-thales",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "335"
+    },
+    {
+      "exhibitor_id": "1400",
+      "company_name": "The AI Journal",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ai-journal",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "336"
+    },
+    {
+      "exhibitor_id": "6599",
+      "company_name": "The Association of Governance, Risk & Compliance",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/association-governance-risk-compliance",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "337"
+    },
+    {
+      "exhibitor_id": "1401",
+      "company_name": "The Banking Scene",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/banking-scene",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "338"
+    },
+    {
+      "exhibitor_id": "4547",
+      "company_name": "The Business Year",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/business-year",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "339"
+    },
+    {
+      "exhibitor_id": "7505",
+      "company_name": "The Central Bulletin",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/central-bulletin",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "340"
+    },
+    {
+      "exhibitor_id": "1402",
+      "company_name": "The Coin Republic",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/coin-republic",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "341"
+    },
+    {
+      "exhibitor_id": "4517",
+      "company_name": "The Connector.",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/connector",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "342"
+    },
+    {
+      "exhibitor_id": "2390",
+      "company_name": "The CRt Partnership",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/crt-partnership",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "343"
+    },
+    {
+      "exhibitor_id": "4197",
+      "company_name": "The Curve Platform",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/curve-platform",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "344"
+    },
+    {
+      "exhibitor_id": "4150",
+      "company_name": "The Financial Times",
+      "stand": "G62",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/financial-times",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "345"
+    },
+    {
+      "exhibitor_id": "1403",
+      "company_name": "The FinTech Marketing Hub",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/fintech-marketing-hub",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "346"
+    },
+    {
+      "exhibitor_id": "1404",
+      "company_name": "The Market Periodical",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/market-periodical",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "347"
+    },
+    {
+      "exhibitor_id": "3632",
+      "company_name": "The News Crypto",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/news-crypto",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "348"
+    },
+    {
+      "exhibitor_id": "8858",
+      "company_name": "The Next Vertical",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/next-vertical",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "349"
+    },
+    {
+      "exhibitor_id": "1405",
+      "company_name": "The Paypers",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/paypers",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "350"
+    },
+    {
+      "exhibitor_id": "4205",
+      "company_name": "The Power 50",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/power-50-53",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "351"
+    },
+    {
+      "exhibitor_id": "1406",
+      "company_name": "The Wall Street Technology Association",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/wall-street-technology-association",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "352"
+    },
+    {
+      "exhibitor_id": "2460",
+      "company_name": "TimesOfAI",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/timesofai",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "353"
+    },
+    {
+      "exhibitor_id": "2459",
+      "company_name": "TimesOfBlockchain",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/timesofblockchain",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "354"
+    },
+    {
+      "exhibitor_id": "8142",
+      "company_name": "Tines",
+      "stand": "H10",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/tines",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "355"
+    },
+    {
+      "exhibitor_id": "1328",
+      "company_name": "tiun AG",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/tiun-ag",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "356"
+    },
+    {
+      "exhibitor_id": "1343",
+      "company_name": "Torus",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/torus",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "357"
+    },
+    {
+      "exhibitor_id": "1342",
+      "company_name": "Traiders Aid",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/traiders-aid",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "358"
+    },
+    {
+      "exhibitor_id": "3479",
+      "company_name": "Travolution",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/travolution",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "359"
+    },
+    {
+      "exhibitor_id": "1407",
+      "company_name": "treasuryXL",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/treasuryxl-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "360"
+    },
+    {
+      "exhibitor_id": "4501",
+      "company_name": "treasuryXL",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/treasuryxl-apfm",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "361"
+    },
+    {
+      "exhibitor_id": "4239",
+      "company_name": "Trendmaster",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/trendmaster",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "362"
+    },
+    {
+      "exhibitor_id": "1318",
+      "company_name": "Trilateral Research",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/trilateral-research",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "363"
+    },
+    {
+      "exhibitor_id": "7560",
+      "company_name": "Tweezr",
+      "stand": "H68",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/tweezr-1",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=T",
+      "source_position": "364"
+    },
+    {
+      "exhibitor_id": "4228",
+      "company_name": "U.Today",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/utoday",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=U",
+      "source_position": "365"
+    },
+    {
+      "exhibitor_id": "4875",
+      "company_name": "Ubiquium",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/ubiquium",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=U",
+      "source_position": "366"
+    },
+    {
+      "exhibitor_id": "1408",
+      "company_name": "Versatile Venture Capital",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/versatile-venture-capital",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=V",
+      "source_position": "367"
+    },
+    {
+      "exhibitor_id": "8868",
+      "company_name": "viaGraph",
+      "stand": "B30",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/viagraph",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=V",
+      "source_position": "368"
+    },
+    {
+      "exhibitor_id": "1409",
+      "company_name": "Voice of Crypto",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/voice-crypto",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=V",
+      "source_position": "369"
+    },
+    {
+      "exhibitor_id": "8438",
+      "company_name": "Volante Technologies",
+      "stand": "F26",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/volante-technologies",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=V",
+      "source_position": "370"
+    },
+    {
+      "exhibitor_id": "4626",
+      "company_name": "Walled AI",
+      "stand": "D66",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/walled-ai",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=W",
+      "source_position": "371"
+    },
+    {
+      "exhibitor_id": "1353",
+      "company_name": "Women in Payments",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/women-payments",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=W",
+      "source_position": "372"
+    },
+    {
+      "exhibitor_id": "8980",
+      "company_name": "Xledger",
+      "stand": "G46",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/xledger",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=X",
+      "source_position": "373"
+    },
+    {
+      "exhibitor_id": "8539",
+      "company_name": "YugabyteDB",
+      "stand": "C50",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/yugabytedb",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=Y",
+      "source_position": "374"
+    },
+    {
+      "exhibitor_id": "4553",
+      "company_name": "Zango",
+      "stand": "F36",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/zango",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=Z",
+      "source_position": "375"
+    },
+    {
+      "exhibitor_id": "1346",
+      "company_name": "Zood",
+      "stand": "",
+      "detail_page_url": "https://www.fintechconnect.com/exhibitors/zood",
+      "source_url": "https://www.fintechconnect.com/exhibitors?azletter=Z",
+      "source_position": "376"
+    }
+  ]
+}
