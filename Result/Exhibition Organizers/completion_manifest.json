@@ -95,6 +95,16 @@
       "event_name": "Guangzhou Design Week 2026",
       "status": "Agent Extraction",
       "extracted_file_name": "guangzhou_design_week_2026_exhibitors.csv"
+    },
+    {
+      "event_name": "GITEX GLOBAL 2026",
+      "status": "Agent Extraction",
+      "extracted_file_name": "gitex_global_2026_exhibitors.csv"
+    },
+    {
+      "event_name": "The 24th Hong Kong Food Festival 2026 (with 24th HK Mega Showcase)",
+      "status": "Agent Extraction",
+      "extracted_file_name": "hong_kong_food_festival_2026_exhibitors.csv"
     }
   ]
 }
