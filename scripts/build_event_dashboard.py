@@ -5,6 +5,7 @@ import csv, html, json
 from pathlib import Path
 
 SNAPSHOT=Path('Result/Exhibition Organizers/control_sheet_snapshot.csv')
+COMPLETION_MANIFEST=Path('Result/Exhibition Organizers/completion_manifest.json')
 OUTPUT=Path('index.html')
 OVERRIDES={
  'Taiwan Innotech Expo 2026 (TIE 2026)':'Result/Exhibition Organizers/Taiwan Innotech Expo/taiwan_innotech_expo_2026_exhibitors.csv',
@@ -29,13 +30,26 @@ def artifact_paths():
    if path.name=='control_sheet_snapshot.csv':continue
    result.setdefault(path.name,path.as_posix())
  return result
+def completion_updates():
+ if not COMPLETION_MANIFEST.exists(): return {}
+ document=json.loads(COMPLETION_MANIFEST.read_text(encoding='utf-8'))
+ if document.get('schema_version') != 1 or not isinstance(document.get('updates'),list):
+  raise ValueError('invalid completion manifest')
+ result={}
+ for item in document['updates']:
+  if set(item) != {'event_name','status','extracted_file_name'} or item['status'] != 'Agent Extraction' or not item['extracted_file_name']:
+   raise ValueError('invalid completion manifest update')
+  if item['event_name'] in result: raise ValueError('duplicate completion manifest event')
+  result[item['event_name']]=item['extracted_file_name']
+ return result
 def main():
- events=rows();paths=artifact_paths()
+ events=rows();paths=artifact_paths();completed=completion_updates()
  payload=[]
  for event in events:
-  filename=event.get('Extracted File Name','').strip()
+  filename=event.get('Extracted File Name','').strip() or completed.get(event['Event Name'],'')
   link=paths.get(filename) if filename else OVERRIDES.get(event['Event Name'])
-  payload.append({'name':event['Event Name'],'organizer':event.get('Event Organizer',''),'dates':event.get('Event Dates',''),'location':event.get('Location',''),'status':event.get('Status',''),'eventUrl':event.get('Event URL',''),'directoryUrl':event.get('Exhibitor Directory Link',''),'customerList':link})
+  status='Agent Extraction' if filename in paths and event['Event Name'] in completed else event.get('Status','')
+  payload.append({'name':event['Event Name'],'organizer':event.get('Event Organizer',''),'dates':event.get('Event Dates',''),'location':event.get('Location',''),'status':status,'eventUrl':event.get('Event URL',''),'directoryUrl':event.get('Exhibitor Directory Link',''),'customerList':link})
  data=json.dumps(payload,ensure_ascii=False).replace('</','<\\/')
  OUTPUT.write_text(TEMPLATE.replace('__DATA__',data),encoding='utf-8')
  print(f'events={len(payload)} customer_lists={sum(bool(x["customerList"]) for x in payload)} output={OUTPUT}')
