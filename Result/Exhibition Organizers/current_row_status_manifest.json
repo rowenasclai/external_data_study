@@ -2,10 +2,10 @@
   "schema_version": 1,
   "updates": [
     {
-      "event_name": "2026 Yiwu Foreign Trade Factory Expo (FTFF)",
-      "status": "For Review",
-      "extracted_file_name": "",
-      "expected_current_status": "Fail"
+      "event_name": "INMEX China 2026 (International Maritime Exhibition)",
+      "status": "Agent Extraction",
+      "extracted_file_name": "inmex_china_2026_exhibitors.csv",
+      "expected_current_status": "New"
     }
   ]
 }
