@@ -190,6 +190,16 @@
       "event_name": "Grandeur World Pet Fair Xiamen 2026 (GWPF Xiamen 2026)",
       "status": "Fail",
       "extracted_file_name": ""
+    },
+    {
+      "event_name": "China (Foshan) International Hydrogen Energy & Fuel Cell Technology and Products Expo 2026 (CHFE 2026)",
+      "status": "Fail",
+      "extracted_file_name": ""
+    },
+    {
+      "event_name": "CIBE 2026 Shanghai (15th China International Bus & Coach Expo)",
+      "status": "Fail",
+      "extracted_file_name": ""
     }
   ]
 }
