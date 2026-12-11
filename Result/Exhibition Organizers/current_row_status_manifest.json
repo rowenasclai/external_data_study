@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updates": [
     {
-      "event_name": "Hot Pots World 2027",
-      "status": "Pending with Participation List",
-      "extracted_file_name": "",
+      "event_name": "NRF 2027: Retail's Big Show",
+      "status": "Agent Extraction",
+      "extracted_file_name": "NRF_2027_exhibitors.csv",
       "expected_current_status": "New"
     }
   ]
