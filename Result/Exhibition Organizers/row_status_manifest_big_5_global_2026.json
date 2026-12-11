@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "updates": [
+    {
+      "event_name": "Big 5 Global 2026",
+      "status": "Agent Extraction",
+      "extracted_file_name": "big_5_global_2026_exhibitors.csv",
+      "expected_current_status": "New"
+    }
+  ]
+}
