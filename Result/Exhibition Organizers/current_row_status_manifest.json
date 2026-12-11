@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updates": [
     {
-      "event_name": "DRT SHOW Hong Kong 2026",
-      "status": "Pending with Participation List",
-      "extracted_file_name": "",
+      "event_name": "International Guangzhou Autombobile",
+      "status": "Agent Extraction",
+      "extracted_file_name": "guangzhou_international_auto_2026_exhibitors.csv",
       "expected_current_status": "New"
     }
   ]
