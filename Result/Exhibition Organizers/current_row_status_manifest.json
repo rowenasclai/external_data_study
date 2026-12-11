@@ -2,8 +2,8 @@
   "schema_version": 1,
   "updates": [
     {
-      "event_name": "International WorkBoat Show 2026",
-      "status": "For Review",
+      "event_name": "EP Shanghai 2026 (International Exhibition on Electric Power Equipment and Technology)",
+      "status": "Scope Mismatch",
       "extracted_file_name": "",
       "expected_current_status": "New"
     }
