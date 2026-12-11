@@ -25,5 +25,5 @@ jobs:
       - name: Mark validated artifacts done
         env:
           GOOGLE_SHEETS_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SHEETS_SERVICE_ACCOUNT_JSON }}
-          CONTROL_MANIFESTS: Result/Exhibition Organizers/completion_manifest.json,Result/Exhibition Organizers/terminal_status_manifest.json,Result/Exhibition Organizers/row_status_manifest_big_5_global_2026.json,Result/Exhibition Organizers/row_status_manifest_autosens_china_2026.json
+          CONTROL_MANIFESTS: Result/Exhibition Organizers/completion_manifest.json,Result/Exhibition Organizers/terminal_status_manifest.json,Result/Exhibition Organizers/row_status_manifest_big_5_global_2026.json,Result/Exhibition Organizers/row_status_manifest_autosens_china_2026.json,Result/Exhibition Organizers/row_status_manifest_intralogistex_singapore_2026.json
         run: python scripts/update_control_sheet.py
