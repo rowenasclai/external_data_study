@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updates": [
     {
-      "event_name": "International Guangzhou Autombobile",
-      "status": "Agent Extraction",
-      "extracted_file_name": "guangzhou_international_auto_2026_exhibitors.csv",
+      "event_name": "GuangZhou International Green Chemical Technology & Equipment and Advanced Materials expo",
+      "status": "Scope Mismatch",
+      "extracted_file_name": "",
       "expected_current_status": "New"
     }
   ]
