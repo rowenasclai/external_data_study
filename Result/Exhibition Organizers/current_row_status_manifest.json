@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "updates": [
+    {
+      "event_name": "ISPO Beijing 2027",
+      "status": "Scope Mismatch",
+      "extracted_file_name": "",
+      "expected_current_status": "New"
+    }
+  ]
+}
