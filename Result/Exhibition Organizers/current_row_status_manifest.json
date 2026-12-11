@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updates": [
     {
-      "event_name": "ILTM Cannes 2026 (International Luxury Travel Market)",
-      "status": "Scope Mismatch",
-      "extracted_file_name": "",
+      "event_name": "Interfoam China 2026",
+      "status": "Agent Extraction",
+      "extracted_file_name": "interfoam_china_2026_exhibitors.csv",
       "expected_current_status": "New"
     }
   ]

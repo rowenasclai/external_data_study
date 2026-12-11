@@ -1,0 +1,1286 @@
+{
+  "metadata": {
+    "event_name": "Interfoam China 2026",
+    "source_listing_url": "https://connect.interfoam.cn/en/showroom-2026/institutions",
+    "control_sheet_directory_url": "https://www.interfoam.cn/en/index/for-visitors/whyvisit/exhibitorlist-2",
+    "control_sheet_url_note": "The control-sheet URL is a general page showing 2025 lists; the current 2026 showroom link was followed from that official page.",
+    "access_method": "public official exhibitor showroom over HTTPS; no login or reusable session state",
+    "reported_total": 178,
+    "records_extracted": 178,
+    "unique_exhibitor_ids": 178,
+    "page_count": 8,
+    "page_size_first_page": 24,
+    "records_by_page": {
+      "0": 24,
+      "1": 24,
+      "2": 24,
+      "3": 24,
+      "4": 24,
+      "5": 24,
+      "6": 24,
+      "7": 10
+    },
+    "covered_pages_zero_based": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "request_timeout_seconds": 25,
+    "retry_policy": "up to two retries for transient network errors and HTTP 408/429/5xx",
+    "request_delay_seconds": 0.8,
+    "retrieved_at_utc": "2026-12-11T18:23:29.576074+00:00"
+  },
+  "records": [
+    {
+      "exhibitor_id": "a96di",
+      "company_name": "Kaiyuan Chemical Machinery Manufacturing Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a96di",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 1
+    },
+    {
+      "exhibitor_id": "c10ek",
+      "company_name": "Wuxi Quanjinhe Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c10ek",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 2
+    },
+    {
+      "exhibitor_id": "965dj5",
+      "company_name": "Carpenter Co. (Shanghai),Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/965dj5",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 3
+    },
+    {
+      "exhibitor_id": "738dk9",
+      "company_name": "嘉兴市精钻新材料科技有限公司",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/738dk9",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 4
+    },
+    {
+      "exhibitor_id": "8c3ei",
+      "company_name": "Sansd (Jiangsu) Environmental Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/8c3ei",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 5
+    },
+    {
+      "exhibitor_id": "abflj",
+      "company_name": "Shandong Zhonghang Taida Composite Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/abflj",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 6
+    },
+    {
+      "exhibitor_id": "d8bdj0",
+      "company_name": "安徽细浪新材料有限公司",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/d8bdj0",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 7
+    },
+    {
+      "exhibitor_id": "b7bem",
+      "company_name": "Changzhou Jinwei Intelligent Equipment Manufacturing Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b7bem",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 8
+    },
+    {
+      "exhibitor_id": "679ln",
+      "company_name": "Jiangsu Hengmao New Materials Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/679ln",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 9
+    },
+    {
+      "exhibitor_id": "5dfge",
+      "company_name": "Changzhou Kangye Rubber & Plastic Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/5dfge",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 10
+    },
+    {
+      "exhibitor_id": "430gn",
+      "company_name": "Anhui Zhaorui New Materials Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/430gn",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 11
+    },
+    {
+      "exhibitor_id": "03adh7",
+      "company_name": "Xinyuan Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/03adh7",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 12
+    },
+    {
+      "exhibitor_id": "332df4",
+      "company_name": "Jiangsu Yuesheng Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/332df4",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 13
+    },
+    {
+      "exhibitor_id": "c07hn",
+      "company_name": "Fengte (Zhejiang) New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c07hn",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 14
+    },
+    {
+      "exhibitor_id": "e36dea",
+      "company_name": "NANJING POLYMERFOAM NEW MATERIALS CO., LTD",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e36dea",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 15
+    },
+    {
+      "exhibitor_id": "cd6ef",
+      "company_name": "Jinjiang Chengchang Footwear Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/cd6ef",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 16
+    },
+    {
+      "exhibitor_id": "c41dj8",
+      "company_name": "上海芃广机械设备有限公司",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c41dj8",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 17
+    },
+    {
+      "exhibitor_id": "c0fdja",
+      "company_name": "ZHEJIANG VEKO AUTOMATION EQUIPMENT CO.,LTD",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c0fdja",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 18
+    },
+    {
+      "exhibitor_id": "a0ddfb",
+      "company_name": "Zhejiang Xinhengtai Advanced Material Co.,Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a0ddfb",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 19
+    },
+    {
+      "exhibitor_id": "f53jf",
+      "company_name": "Jiangsu Haosheng Plastics Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/f53jf",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 20
+    },
+    {
+      "exhibitor_id": "ba6de6",
+      "company_name": "Jiangsu Changshuo New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/ba6de6",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 21
+    },
+    {
+      "exhibitor_id": "a8bdf",
+      "company_name": "Changzhou Shunxiang Materials Group Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a8bdf",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 22
+    },
+    {
+      "exhibitor_id": "a81dk8",
+      "company_name": "Ningbo Yongliu New Material Technology Co.Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a81dk8",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 23
+    },
+    {
+      "exhibitor_id": "552ij",
+      "company_name": "Feininger (Nanjing) Energy Saving Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/552ij",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=0",
+      "source_position": 24
+    },
+    {
+      "exhibitor_id": "336dn5",
+      "company_name": "Quanzhou Tongxinyuan New Materials Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/336dn5",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 1
+    },
+    {
+      "exhibitor_id": "65adi9",
+      "company_name": "Wuxi Junyan Rubber and Plastic Co., Ltd.‌‌‌",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/65adi9",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 2
+    },
+    {
+      "exhibitor_id": "433dh4",
+      "company_name": "Zhangzhou Yaokun New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/433dh4",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 3
+    },
+    {
+      "exhibitor_id": "2ecdi7",
+      "company_name": "SCM Industrial Chemical Co.,Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/2ecdi7",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 4
+    },
+    {
+      "exhibitor_id": "7a5dn",
+      "company_name": "Suqian Lantu Polymer Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/7a5dn",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 5
+    },
+    {
+      "exhibitor_id": "89bgi",
+      "company_name": "Jinjiang Huoju Hydraulic Machinery Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/89bgi",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 6
+    },
+    {
+      "exhibitor_id": "339di3",
+      "company_name": "Zhejiang Huafeng Thermoplastic Polyurethane Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/339di3",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 7
+    },
+    {
+      "exhibitor_id": "486eg",
+      "company_name": "Guangdong Benqi New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/486eg",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 8
+    },
+    {
+      "exhibitor_id": "4cedhb",
+      "company_name": "Shandong TongJia Machinery Co.,Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/4cedhb",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 9
+    },
+    {
+      "exhibitor_id": "894dh0",
+      "company_name": "Newcean foam technology Co.,ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/894dh0",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 10
+    },
+    {
+      "exhibitor_id": "f86k",
+      "company_name": "Fujian Stambol New Materials Technology Co., Ltd.,",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/f86k",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 11
+    },
+    {
+      "exhibitor_id": "804dg7",
+      "company_name": "WUXI CHANGHONG MASTERBATCHES CO.,LTD.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/804dg7",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 12
+    },
+    {
+      "exhibitor_id": "e0bdk3",
+      "company_name": "Changzhou Xutu Machinery Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e0bdk3",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 13
+    },
+    {
+      "exhibitor_id": "c61dib",
+      "company_name": "Yangzhou Wangu Intelligent Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c61dib",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 14
+    },
+    {
+      "exhibitor_id": "4b1dj4",
+      "company_name": "WINRIM Medical Housing Solution (Suzhou) Co. Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/4b1dj4",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 15
+    },
+    {
+      "exhibitor_id": "cb5hl",
+      "company_name": "Zigong Zhongtiansheng New Materials Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/cb5hl",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 16
+    },
+    {
+      "exhibitor_id": "1c0gf",
+      "company_name": "Chuzhou Ruixing Polymer Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/1c0gf",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 17
+    },
+    {
+      "exhibitor_id": "897gg",
+      "company_name": "Ningguo Puwan Polymer Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/897gg",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 18
+    },
+    {
+      "exhibitor_id": "db8dk7",
+      "company_name": "HQHT Foma·Intelligent Equipment",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/db8dk7",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 19
+    },
+    {
+      "exhibitor_id": "101if",
+      "company_name": "Changzhou Hualian Waterproof Material Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/101if",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 20
+    },
+    {
+      "exhibitor_id": "11edn7",
+      "company_name": "Wuxi Ruiaide Testing Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/11edn7",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 21
+    },
+    {
+      "exhibitor_id": "7d8dlb",
+      "company_name": "尼伦化学（上海）有限公司",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/7d8dlb",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 22
+    },
+    {
+      "exhibitor_id": "774ii",
+      "company_name": "Guangdong Huasu InteIIigent Equipment TechnoIogy Co.,Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/774ii",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 23
+    },
+    {
+      "exhibitor_id": "ce3djb",
+      "company_name": "Yibao (Fujian) Polymer Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/ce3djb",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=1",
+      "source_position": 24
+    },
+    {
+      "exhibitor_id": "d75dka",
+      "company_name": "东莞市蔚源智能机械有限公司",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/d75dka",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 1
+    },
+    {
+      "exhibitor_id": "9badk6",
+      "company_name": "Wuxi Fillmore New Material Co.,Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/9badk6",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 2
+    },
+    {
+      "exhibitor_id": "138di6",
+      "company_name": "Shandong Tianyuan Machinery Manufacturing Co., LTD.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/138di6",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 3
+    },
+    {
+      "exhibitor_id": "f71dk0",
+      "company_name": "山东优莱沃自动化设备有限公司",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/f71dk0",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 4
+    },
+    {
+      "exhibitor_id": "5beje",
+      "company_name": "MEINAITE",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/5beje",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 5
+    },
+    {
+      "exhibitor_id": "8e0hf",
+      "company_name": "Jinan Yanshi CNC Equipment Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/8e0hf",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 6
+    },
+    {
+      "exhibitor_id": "7e5dg4",
+      "company_name": "Linyi Rongfengteng CNC Machinery Co.,Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/7e5dg4",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 7
+    },
+    {
+      "exhibitor_id": "1ebdh6",
+      "company_name": "QUANZHOU SUPERCRITICAL FOAM NEW MATERIAL",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/1ebdh6",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 8
+    },
+    {
+      "exhibitor_id": "926de8",
+      "company_name": "Shandong Lead Chemicals Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/926de8",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 9
+    },
+    {
+      "exhibitor_id": "357dg5",
+      "company_name": "Olefen (Shanghai) Environmental Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/357dg5",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 10
+    },
+    {
+      "exhibitor_id": "b11eh",
+      "company_name": "TAIAN STRENGTH EQUIPMENTS CO., LTD",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b11eh",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 11
+    },
+    {
+      "exhibitor_id": "f09lg",
+      "company_name": "Fujian Dongpu Technology Industry Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/f09lg",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 12
+    },
+    {
+      "exhibitor_id": "8a2di0",
+      "company_name": "Jitai (Fujian) Sports Goods Co., Ltd.‌",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/8a2di0",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 13
+    },
+    {
+      "exhibitor_id": "96fde5",
+      "company_name": "Jinjiang Kaijia Machinery Manufacturing Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/96fde5",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 14
+    },
+    {
+      "exhibitor_id": "b6edg8",
+      "company_name": "FUJIAN KINGMIN MACHINERY CO.,LTD",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b6edg8",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 15
+    },
+    {
+      "exhibitor_id": "b44de7",
+      "company_name": "BASF (China) Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b44de7",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 16
+    },
+    {
+      "exhibitor_id": "174ji",
+      "company_name": "Zhejiang Jinjia Plastic Machinery Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/174ji",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 17
+    },
+    {
+      "exhibitor_id": "9d8el",
+      "company_name": "Jiangsu Hongli Weighing Equipment Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/9d8el",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 18
+    },
+    {
+      "exhibitor_id": "93fdk",
+      "company_name": "Weihai Newera Chemical Machinery MFG Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/93fdk",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 19
+    },
+    {
+      "exhibitor_id": "898gj",
+      "company_name": "NINGBO MICRO-FOAM TECHNOLOGY CO.,LTD.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/898gj",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 20
+    },
+    {
+      "exhibitor_id": "a08dnb",
+      "company_name": "Shandong Xintaixin Intelligent Equipment Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a08dnb",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 21
+    },
+    {
+      "exhibitor_id": "87ddh",
+      "company_name": "Wuxi HI-TEC Environmental Material Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/87ddh",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 22
+    },
+    {
+      "exhibitor_id": "06fke",
+      "company_name": "Jinan AOL CNC Equipment Co.,Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/06fke",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 23
+    },
+    {
+      "exhibitor_id": "a41df0",
+      "company_name": "Evonik Specialty Chemicals (Shanghai) Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a41df0",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=2",
+      "source_position": 24
+    },
+    {
+      "exhibitor_id": "a0bdg3",
+      "company_name": "Hubei Yuchuan New Material Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a0bdg3",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 1
+    },
+    {
+      "exhibitor_id": "521dn4",
+      "company_name": "Nanjing Jundiao Electronic Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/521dn4",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 2
+    },
+    {
+      "exhibitor_id": "c2bdf5",
+      "company_name": "Nantong Sanying Polyurethane Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c2bdf5",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 3
+    },
+    {
+      "exhibitor_id": "b2afj",
+      "company_name": "Quanzhou Haitai Chemical Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b2afj",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 4
+    },
+    {
+      "exhibitor_id": "a9edj",
+      "company_name": "TSRC (Shanghai) Industrial Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a9edj",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 5
+    },
+    {
+      "exhibitor_id": "372dj3",
+      "company_name": "山东群泰特种装备有限公司",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/372dj3",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 6
+    },
+    {
+      "exhibitor_id": "d8bhg",
+      "company_name": "MEGA MASTER TECHNOLOGY",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/d8bhg",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 7
+    },
+    {
+      "exhibitor_id": "283ki",
+      "company_name": "Shenzhen Taike Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/283ki",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 8
+    },
+    {
+      "exhibitor_id": "806dh9",
+      "company_name": "ACME TEMP",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/806dh9",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 9
+    },
+    {
+      "exhibitor_id": "b36kn",
+      "company_name": "Yixing Masite New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b36kn",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 10
+    },
+    {
+      "exhibitor_id": "fbehm",
+      "company_name": "Quanzhou Guoyan New Materials Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/fbehm",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 11
+    },
+    {
+      "exhibitor_id": "acfdf9",
+      "company_name": "SUZHOU HSM TECHNOLOGIES CO., LTD",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/acfdf9",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 12
+    },
+    {
+      "exhibitor_id": "a94de4",
+      "company_name": "CHINA GWELL CO.,LTD.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a94de4",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 13
+    },
+    {
+      "exhibitor_id": "b79de0",
+      "company_name": "IVOSAC (Shanghai) Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b79de0",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 14
+    },
+    {
+      "exhibitor_id": "3cegh",
+      "company_name": "Ningbo Zhongyuan Pigments Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/3cegh",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 15
+    },
+    {
+      "exhibitor_id": "cd7de9",
+      "company_name": "Zhejiang Joysun New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/cd7de9",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 16
+    },
+    {
+      "exhibitor_id": "a4ddkb",
+      "company_name": "JIN JINAG YI TONG MACHINERY",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a4ddkb",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 17
+    },
+    {
+      "exhibitor_id": "b59fi",
+      "company_name": "Changzhou Parkway Foam Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b59fi",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 18
+    },
+    {
+      "exhibitor_id": "2d6dn9",
+      "company_name": "Wuxi Daose New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/2d6dn9",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 19
+    },
+    {
+      "exhibitor_id": "157jm",
+      "company_name": "SKY ONE PRECISION MACHINERY (QUANZHOU) CO., LTD",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/157jm",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 20
+    },
+    {
+      "exhibitor_id": "e80dg9",
+      "company_name": "Fujian Jinjiang Jinyi Shoe Material Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e80dg9",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 21
+    },
+    {
+      "exhibitor_id": "798li",
+      "company_name": "Yantai WINPLUS Machinery Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/798li",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 22
+    },
+    {
+      "exhibitor_id": "4a7dn3",
+      "company_name": "Shandong Menglianggu Machinery Manufacturing Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/4a7dn3",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 23
+    },
+    {
+      "exhibitor_id": "47ajg",
+      "company_name": "Fujian Jinjiang Dayuan Footwear & Plastics Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/47ajg",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=3",
+      "source_position": 24
+    },
+    {
+      "exhibitor_id": "d24deb",
+      "company_name": "(Global Shoes Network)",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/d24deb",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 1
+    },
+    {
+      "exhibitor_id": "b33dm",
+      "company_name": "Dongguan U-Long Machinery Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b33dm",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 2
+    },
+    {
+      "exhibitor_id": "1e9dl",
+      "company_name": "Wuxi Mutak Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/1e9dl",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 3
+    },
+    {
+      "exhibitor_id": "6f4dh8",
+      "company_name": "Addenda Chemical Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/6f4dh8",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 4
+    },
+    {
+      "exhibitor_id": "e8adk5",
+      "company_name": "宿迁向鼎科技有限公司",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e8adk5",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 5
+    },
+    {
+      "exhibitor_id": "24edk4",
+      "company_name": "上海道旭橡塑材料有限公司",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/24edk4",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 6
+    },
+    {
+      "exhibitor_id": "73elf",
+      "company_name": "SHANGHAI BLUE STONE PLASTIC PRODUCTS CO., LTD.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/73elf",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 7
+    },
+    {
+      "exhibitor_id": "d98dj6",
+      "company_name": "Ruitian Air Compressor (Suzhou) Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/d98dj6",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 8
+    },
+    {
+      "exhibitor_id": "8e6km",
+      "company_name": "Guangzhou Bio-plus Materials Technology Co.,Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/8e6km",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 9
+    },
+    {
+      "exhibitor_id": "351fm",
+      "company_name": "Jiangsu Huichi Rubber & Plastic Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/351fm",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 10
+    },
+    {
+      "exhibitor_id": "c52in",
+      "company_name": "hetech group-Hirsch Erlenbach Technology",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c52in",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 11
+    },
+    {
+      "exhibitor_id": "0afdfa",
+      "company_name": "Zhejiang Runyang New Materials Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/0afdfa",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 12
+    },
+    {
+      "exhibitor_id": "ea3fg",
+      "company_name": "Hangzhou Welleps Technology Co.,Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/ea3fg",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 13
+    },
+    {
+      "exhibitor_id": "9c7gk",
+      "company_name": "Shishi Keming Weirong New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/9c7gk",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 14
+    },
+    {
+      "exhibitor_id": "32ddf6",
+      "company_name": "UNI-GLORY TECHNOLOGY (DONGGUAN) Co., LTD",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/32ddf6",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 15
+    },
+    {
+      "exhibitor_id": "070dj9",
+      "company_name": "Chengdu Meinemin New Material Technology Co.,Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/070dj9",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 16
+    },
+    {
+      "exhibitor_id": "e96j",
+      "company_name": "Changzhou Wankai Plastics Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e96j",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 17
+    },
+    {
+      "exhibitor_id": "250kh",
+      "company_name": "Runjia Foaming (Suzhou) Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/250kh",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 18
+    },
+    {
+      "exhibitor_id": "0abjl",
+      "company_name": "Shanghai Huide Science & Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/0abjl",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 19
+    },
+    {
+      "exhibitor_id": "951dg0",
+      "company_name": "Quanzhou Honghai New Material Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/951dg0",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 20
+    },
+    {
+      "exhibitor_id": "360df7",
+      "company_name": "Miracll Chemicals Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/360df7",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 21
+    },
+    {
+      "exhibitor_id": "74dfk",
+      "company_name": "Shanghai Changkun Intelligent Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/74dfk",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 22
+    },
+    {
+      "exhibitor_id": "c15ih",
+      "company_name": "Zhejiang Huachuang Carbon One Intelligent Manufacturing Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c15ih",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 23
+    },
+    {
+      "exhibitor_id": "43fhj",
+      "company_name": "Zhejiang Yadina New Materials Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/43fhj",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=4",
+      "source_position": 24
+    },
+    {
+      "exhibitor_id": "1f9df8",
+      "company_name": "Jiangsu Chengfeng New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/1f9df8",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 1
+    },
+    {
+      "exhibitor_id": "ec0hi",
+      "company_name": "Hefei Sairui CNC Equipment Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/ec0hi",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 2
+    },
+    {
+      "exhibitor_id": "f8dhk",
+      "company_name": "Huizhou Lituo New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/f8dhk",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 3
+    },
+    {
+      "exhibitor_id": "e37il",
+      "company_name": "Jinjiang Shanshui Rubber & Plastic Machinery Manufacturing Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e37il",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 4
+    },
+    {
+      "exhibitor_id": "905gl",
+      "company_name": "Hangzhou Hongcheng Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/905gl",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 5
+    },
+    {
+      "exhibitor_id": "114fn",
+      "company_name": "Suzhou Shincell New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/114fn",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 6
+    },
+    {
+      "exhibitor_id": "0cbfl",
+      "company_name": "Shanghai Baiyan Industrial Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/0cbfl",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 7
+    },
+    {
+      "exhibitor_id": "740h",
+      "company_name": "AIT Chemical, Inc",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/740h",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 8
+    },
+    {
+      "exhibitor_id": "636gm",
+      "company_name": "Guangdong Hailex New Materials Co.,Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/636gm",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 9
+    },
+    {
+      "exhibitor_id": "71akk",
+      "company_name": "Dongguan HyperFoam New Materials Technology Co.,Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/71akk",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 10
+    },
+    {
+      "exhibitor_id": "c6eee",
+      "company_name": "Anhui Xinjiurui Materials Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c6eee",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 11
+    },
+    {
+      "exhibitor_id": "3ffhh",
+      "company_name": "Shandong Taisheng Sports Industry Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/3ffhh",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 12
+    },
+    {
+      "exhibitor_id": "a2djk",
+      "company_name": "Changzhou Jiaqi New Materials Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a2djk",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 13
+    },
+    {
+      "exhibitor_id": "fdckf",
+      "company_name": "Anhui Jianfeng Automotive Interior Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/fdckf",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 14
+    },
+    {
+      "exhibitor_id": "859en",
+      "company_name": "Shanghai Moyuan Industrial Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/859en",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 15
+    },
+    {
+      "exhibitor_id": "beajj",
+      "company_name": "Qingdao Naisite Rubber & Plastic Products Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/beajj",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 16
+    },
+    {
+      "exhibitor_id": "799dna",
+      "company_name": "Nanjing Chuangbo Machinery Equipment Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/799dna",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 17
+    },
+    {
+      "exhibitor_id": "24cig",
+      "company_name": "Zhejiang Starpulse New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/24cig",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 18
+    },
+    {
+      "exhibitor_id": "23bde",
+      "company_name": "Chuzhou Narui Daily Necessities Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/23bde",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 19
+    },
+    {
+      "exhibitor_id": "b48dh3",
+      "company_name": "Ouneng Machinery",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b48dh3",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 20
+    },
+    {
+      "exhibitor_id": "c02dj7",
+      "company_name": "Acmepak Packaging Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/c02dj7",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 21
+    },
+    {
+      "exhibitor_id": "5dakl",
+      "company_name": "Kaiyuan Chemical Machinery & Vessels Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/5dakl",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 22
+    },
+    {
+      "exhibitor_id": "bb2jh",
+      "company_name": "Jinjiang Huizhong Machinery Equipment Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/bb2jh",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 23
+    },
+    {
+      "exhibitor_id": "55edi5",
+      "company_name": "Changzhou City Huaxin Plastic Products Co., Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/55edi5",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=5",
+      "source_position": 24
+    },
+    {
+      "exhibitor_id": "254dn0",
+      "company_name": "ZHEJIANG HYTITAN NEW MATERIAL TECHNOLOGY CO.,LTD.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/254dn0",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 1
+    },
+    {
+      "exhibitor_id": "793jn",
+      "company_name": "Baoding Bangtai Polymer New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/793jn",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 2
+    },
+    {
+      "exhibitor_id": "13cll",
+      "company_name": "Zhejiang Jiawei New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/13cll",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 3
+    },
+    {
+      "exhibitor_id": "f0cej",
+      "company_name": "Kunshan Hainada Plastics Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/f0cej",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 4
+    },
+    {
+      "exhibitor_id": "5fdg",
+      "company_name": "Zhejiang Shanghe Plastic Materials",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/5fdg",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 5
+    },
+    {
+      "exhibitor_id": "e92df3",
+      "company_name": "Shanghai Plastics Research Institute Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e92df3",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 6
+    },
+    {
+      "exhibitor_id": "2a1dn8",
+      "company_name": "Shanghai Hengning New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/2a1dn8",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 7
+    },
+    {
+      "exhibitor_id": "b10dga",
+      "company_name": "Nanjing Sanhe Juli New Material Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/b10dga",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 8
+    },
+    {
+      "exhibitor_id": "a95dg6",
+      "company_name": "Youying New Material (Shaoxing, Zhejiang) Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a95dg6",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 9
+    },
+    {
+      "exhibitor_id": "e8cdha",
+      "company_name": "Werba-Chem GmbH",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e8cdha",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 10
+    },
+    {
+      "exhibitor_id": "400ff",
+      "company_name": "Changzhou Sanhe Plastics Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/400ff",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 11
+    },
+    {
+      "exhibitor_id": "078dh5",
+      "company_name": "Shanghai Qianbao Fine Chemical Co., Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/078dh5",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 12
+    },
+    {
+      "exhibitor_id": "dc9lm",
+      "company_name": "Dongguan Jingang Machinery Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/dc9lm",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 13
+    },
+    {
+      "exhibitor_id": "628fe",
+      "company_name": "Wuxi Tianyu Rubber & Plastic Machinery Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/628fe",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 14
+    },
+    {
+      "exhibitor_id": "d36l",
+      "company_name": "Hubei Sansheng Knives Saws Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/d36l",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 15
+    },
+    {
+      "exhibitor_id": "4d1kj",
+      "company_name": "Nantong Lvmeijia Plastics Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/4d1kj",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 16
+    },
+    {
+      "exhibitor_id": "e41he",
+      "company_name": "Jinjiang Shida Fine Plastics Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e41he",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 17
+    },
+    {
+      "exhibitor_id": "012dg",
+      "company_name": "Shandong Enter New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/012dg",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 18
+    },
+    {
+      "exhibitor_id": "890dia",
+      "company_name": "NOURYON CHEMICALS (NINGBO)CO.,LTD.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/890dia",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 19
+    },
+    {
+      "exhibitor_id": "763im",
+      "company_name": "Xinjiang Blue Ridge Tunhe Sci.&Tech. Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/763im",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 20
+    },
+    {
+      "exhibitor_id": "447ie",
+      "company_name": "MAXIMATOR (Shanghai) Fluid Engineering Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/447ie",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 21
+    },
+    {
+      "exhibitor_id": "12edi4",
+      "company_name": "Zhenze New Materials (Hubei) Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/12edi4",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 22
+    },
+    {
+      "exhibitor_id": "e70di8",
+      "company_name": "KUNSTEK CORPORATION",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/e70di8",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 23
+    },
+    {
+      "exhibitor_id": "6dfik",
+      "company_name": "Shanghai Zhongxiang New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/6dfik",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=6",
+      "source_position": 24
+    },
+    {
+      "exhibitor_id": "6d6dgb",
+      "company_name": "Shanghai Eagle High Technology Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/6d6dgb",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 1
+    },
+    {
+      "exhibitor_id": "d71le",
+      "company_name": "CHEMELITE INC.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/d71le",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 2
+    },
+    {
+      "exhibitor_id": "0a7de3",
+      "company_name": "Wuxi Chengfengcheng New Materials Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/0a7de3",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 3
+    },
+    {
+      "exhibitor_id": "d7clk",
+      "company_name": "Dongguan Hengyang Automation Equipment Co., Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/d7clk",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 4
+    },
+    {
+      "exhibitor_id": "8adlh",
+      "company_name": "Dongguan Gaohong Machinery Manufacturing Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/8adlh",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 5
+    },
+    {
+      "exhibitor_id": "a7akg",
+      "company_name": "SHANGHAI YANGHUA PAPER CO.,LTD.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/a7akg",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 6
+    },
+    {
+      "exhibitor_id": "275fh",
+      "company_name": "Shanghai Liuxin Automatic Control Valves Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/275fh",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 7
+    },
+    {
+      "exhibitor_id": "241i",
+      "company_name": "Dongguan Dongyou Machinery Equipment Co., Ltd.",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/241i",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 8
+    },
+    {
+      "exhibitor_id": "9ffdn6",
+      "company_name": "Foshan Nanhai Xiqiao Chuanghong Sponge Products Factory",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/9ffdn6",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 9
+    },
+    {
+      "exhibitor_id": "ee1f",
+      "company_name": "Anhui Mesja New Materials Co., Ltd",
+      "detail_url": "https://connect.interfoam.cn/en/showroom-2026/institutions/ee1f",
+      "source_page": "https://connect.interfoam.cn/en/showroom-2026/institutions?filter_quick_search=&filter_quick_searchExcluded=&filter_quick_searchSearchBy=match_query&filter_alphabetically=&filter_alphabeticallyExcluded=&filter_alphabeticallySearchBy=term_query&filter_product_category=&filter_product_categoryExcluded=&filter_product_categorySearchBy=term_query&filter_application_fields=&filter_application_fieldsExcluded=&filter_application_fieldsSearchBy=term_query&filter_geography=&filter_geographyExcluded=&filter_geographySearchBy=term_query&filter_space_room_code=&filter_space_room_codeExcluded=&filter_space_room_codeSearchBy=term_query&filter_booth_number=&filter_booth_numberExcluded=&filter_booth_numberSearchBy=term_query&sortby=&page=7",
+      "source_position": 10
+    }
+  ]
+}
