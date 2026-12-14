@@ -46,6 +46,19 @@
         "No source roster was accessed, and no challenge or access-control mechanism was bypassed."
       ],
       "outcome": "For Review"
+    },
+    {
+      "sheet_row": 186,
+      "event_name": "PGA Show 2027",
+      "expected_current_status": "New",
+      "official_event_url": "https://www.pgashow.com/en-us/show-info/exhibitor-list/exhibitor-details.fj%20dynamics.org-d6ba0652-eaa4-4517-aa9a-258cadb27c71.html",
+      "official_directory_url": "https://www.pgashow.com/en-us/show-info/exhibitor-list/exhibitor-details.fj%20dynamics.org-d6ba0652-eaa4-4517-aa9a-258cadb27c71.html",
+      "source_observations": [
+        "Normal TLS-verified request returned HTTP 200, title 'Exhibitor Details', and current January 2027 edition metadata.",
+        "The server response contained application configuration but no source-published exhibitor-detail fields, roster records, or coverage total for validation.",
+        "No unproven configured service or access-control mechanism was used."
+      ],
+      "outcome": "For Review"
     }
   ]
 }
