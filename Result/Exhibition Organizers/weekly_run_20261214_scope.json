@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "run_started_at": "2026-12-14T10:05:07+08:00",
+  "control_sheet_source": "https://docs.google.com/spreadsheets/d/1WJHV8bBeiCJbY-zo5zFDUuYoUH_LNXPHuIqUlPqP0II/export?format=csv",
+  "cohort_rule": "exact live Status equals New at snapshot start",
+  "snapshot_header_physical_row": 4,
+  "snapshot_nonblank_data_rows": 186,
+  "snapshot_new_count": 8,
+  "cohort_sheet_rows_in_order": [183, 184, 185, 186, 187, 188, 189, 190],
+  "current_row": {
+    "sheet_row": 183,
+    "event_name": "PSI 2027 (European Leading Trade Show of the Promotional Products Industry)",
+    "expected_current_status": "New",
+    "official_event_url": "https://www.psi-messe.com/en-gb.html",
+    "official_directory_url": "https://www.psi-messe.com/en-gb/exhibitor-directory.html",
+    "source_observations": [
+      "Normal TLS-verified request returned HTTP 200 and page title 'Exhibitor Directory'.",
+      "The source page identifies the 12-14 January 2027 event edition.",
+      "The server response exposed edition configuration but no parseable public roster records or endpoint-reported total.",
+      "An ordinary public browser-rendering fallback could not be inspected because its CDP Page.enable operation timed out; no access-control bypass was attempted."
+    ],
+    "outcome": "For Review",
+    "outcome_reason": "The official current-edition directory is present, but public roster coverage could not be independently validated or extracted without relying on an unproven configured service."
+  }
+}
