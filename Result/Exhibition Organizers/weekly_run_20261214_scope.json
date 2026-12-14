@@ -34,6 +34,18 @@
         "No source-provided company roster, stable roster IDs, or coverage total was present in the server response."
       ],
       "outcome": "No Exhibitor List"
+    },
+    {
+      "sheet_row": 185,
+      "event_name": "Maison&Objet Paris 2027 (Premier January)",
+      "expected_current_status": "New",
+      "official_event_url": "https://www.maison-objet.com/en/premier/exhibitors",
+      "official_directory_url": "https://www.maison-objet.com/en/premier/exhibitors",
+      "source_observations": [
+        "Normal TLS-verified request returned HTTP 200 containing an Incapsula 'Request unsuccessful' iframe rather than the public directory.",
+        "No source roster was accessed, and no challenge or access-control mechanism was bypassed."
+      ],
+      "outcome": "For Review"
     }
   ]
 }
