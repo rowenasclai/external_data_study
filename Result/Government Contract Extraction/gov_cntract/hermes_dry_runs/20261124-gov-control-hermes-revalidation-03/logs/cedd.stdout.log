@@ -1,0 +1,21 @@
+[L1] Discovered 19 unique contract detail links.
+[L2] Fetching 1/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2419.html
+[L2] Fetching 2/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2422.html
+[L2] Fetching 3/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2416.html
+[L2] Fetching 4/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2412.html
+[L2] Fetching 5/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2423.html
+[L2] Fetching 6/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2414.html
+[L2] Fetching 7/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2415.html
+[L2] Fetching 8/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2417.html
+[L2] Fetching 9/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2420.html
+[L2] Fetching 10/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2413.html
+[L2] Fetching 11/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2398.html
+[L2] Fetching 12/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2404.html
+[L2] Fetching 13/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2392.html
+[L2] Fetching 14/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2410.html
+[L2] Fetching 15/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2408.html
+[L2] Fetching 16/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2399.html
+[L2] Fetching 17/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2405.html
+[L2] Fetching 18/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2409.html
+[L2] Fetching 19/19: https://www.cedd.gov.hk/eng/tender-notices/contracts/contracts-awarded/index-id-2391.html
+[CEDD] Wrote 19 complete records to /srv/sgd-playground/usecases/exhibition-crawling/Result/Government Contract Extraction/gov_cntract/hermes_dry_runs/20261124-gov-control-hermes-revalidation-03/Raw/data/gov_cedd.json
