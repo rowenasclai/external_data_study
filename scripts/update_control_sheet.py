@@ -11,7 +11,14 @@ from googleapiclient.discovery import build
 
 SPREADSHEET_ID = "1WJHV8bBeiCJbY-zo5zFDUuYoUH_LNXPHuIqUlPqP0II"
 HEADERS = {"Event Name", "Status", "Extracted File Name"}
-ALLOWED_STATUSES = {"Agent Extraction", "Fail"}
+ALLOWED_STATUSES = {
+    "Agent Extraction",
+    "Fail",
+    "For Review",
+    "No Exhibitor List",
+    "Pending with Participation List",
+    "Scope Mismatch",
+}
 SCOPES = ["https://www.googleapis.com/auth/spreadsheets"]
 
 
@@ -20,7 +27,9 @@ def main() -> int:
         Path(path.strip())
         for path in os.environ.get(
             "CONTROL_MANIFESTS",
-            "Result/Exhibition Organizers/completion_manifest.json",
+            "Result/Exhibition Organizers/completion_manifest.json,"
+            "Result/Exhibition Organizers/terminal_status_manifest.json,"
+            "Result/Exhibition Organizers/current_row_status_manifest.json",
         ).split(",")
         if path.strip()
     ]
@@ -31,17 +40,22 @@ def main() -> int:
         if manifest.get("schema_version") != 1 or not isinstance(updates, list) or not updates:
             raise ValueError(f"invalid control manifest: {manifest_path}")
         for item in updates:
-            if set(item) != {"event_name", "status", "extracted_file_name"}:
+            permitted_keys = {"event_name", "status", "extracted_file_name"}
+            has_guard = "expected_current_status" in item
+            if set(item) != permitted_keys | ({"expected_current_status"} if has_guard else set()):
                 raise ValueError("manifest item has unexpected fields")
             name, status, filename = (str(item[key]).strip() for key in ("event_name", "status", "extracted_file_name"))
             if not name or status not in ALLOWED_STATUSES or "/" in filename or "\\" in filename:
                 raise ValueError("manifest contains an unapproved status or filename")
             requires_filename = status == "Agent Extraction"
             if requires_filename != bool(filename):
-                raise ValueError("Agent Extraction requires a filename; Fail requires it to be blank")
+                raise ValueError("Agent Extraction requires a filename; other statuses require it to be blank")
+            expected_status = str(item["expected_current_status"]).strip() if has_guard else None
+            if has_guard and not expected_status:
+                raise ValueError("expected_current_status must be non-empty")
             if name in requested:
                 raise ValueError(f"duplicate event in control manifests: {name}")
-            requested[name] = (status, filename)
+            requested[name] = (status, filename, expected_status)
 
     credentials_data = json.loads(os.environ["GOOGLE_SHEETS_SERVICE_ACCOUNT_JSON"])
     # GitHub secrets should contain the JSON object directly. Accept one extra
@@ -75,17 +89,22 @@ def main() -> int:
                 event_name = record[event_col].strip() if len(record) > event_col else ""
                 if event_name not in requested:
                     continue
-                target_status, target_filename = requested[event_name]
+                target_status, target_filename, expected_status = requested[event_name]
                 current_status = record[status_col].strip() if len(record) > status_col else ""
                 current_filename = record[file_col].strip() if len(record) > file_col else ""
+                if expected_status is not None and current_status != expected_status:
+                    raise ValueError(
+                        f"refusing to update {event_name!r}: expected current status "
+                        f"{expected_status!r}, found {current_status!r}"
+                    )
+                if expected_status is None and current_status not in {"New", target_status}:
+                    raise ValueError(
+                        f"refusing unguarded update of {event_name!r} with current status "
+                        f"{current_status!r}"
+                    )
                 if current_status == target_status and current_filename == target_filename:
                     found.add(event_name)
                     continue
-                # The manifests are an explicit event allowlist. The requested
-                # standardized Agent Extraction/Fail labels may correct any
-                # previous workflow label for those named events.
-                if current_status != "New" and target_status not in ALLOWED_STATUSES:
-                    raise ValueError(f"refusing to overwrite {event_name!r} with current status {current_status!r}")
                 for column, value in ((status_col, target_status), (file_col, target_filename)):
                     letter = chr(ord("A") + column)
                     batch.append({"range": f"'{title}'!{letter}{row_number}", "values": [[value]]})

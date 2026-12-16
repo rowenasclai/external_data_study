@@ -115,6 +115,11 @@
       "event_name": "HKPCA Show 2026 (International Electronics Circuit Exhibition Shenzhen)",
       "status": "Agent Extraction",
       "extracted_file_name": "hkpca_show_2026_exhibitors.csv"
+    },
+    {
+      "event_name": "Taipei Building Show 2026 (38th Taipei Int'l Building, Construction & Decoration Exhibition)",
+      "status": "Agent Extraction",
+      "extracted_file_name": "taipei_building_show_2026_exhibitors.csv"
     }
   ]
 }
