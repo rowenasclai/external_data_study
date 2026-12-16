@@ -19,7 +19,7 @@ CRAWL_PYTHON = ROOT / ".venv-crawl4ai" / "bin" / "python"
 PLAYWRIGHT_PYTHON = ROOT / ".venv-playwright" / "bin" / "python"
 BROWSER_PATH = ROOT / ".playwright-browsers"
 TIMEZONE = ZoneInfo("Asia/Hong_Kong")
-LEAD_DAYS = (3, 7, 10, 14, 30)
+LEAD_DAYS = (26, 27, 28, 29, 30)
 DATE_FORMATS = ("%m/%d/%y %H:%M", "%m/%d/%Y %H:%M", "%Y-%m-%d", "%Y-%m-%d %H:%M:%S")
 STAGES = (
     ("L1", CRAWL_PYTHON, LEGACY_DIR / "hktdc_exhibit_L1.py", "interactive"),
