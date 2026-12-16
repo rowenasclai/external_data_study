@@ -1,0 +1,130 @@
+{
+  "canonical_hktdc_paths_overwritten": false,
+  "files": [
+    {
+      "bytes": 53177,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/ecoexpoasia/hktdc_ecoexpoasia_L1.csv",
+      "sha256": "3194e02c26df64bb0ace019843ab38f0fcbfd192099a5ed20140273e67ef2d8c"
+    },
+    {
+      "bytes": 68167,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/ecoexpoasia/hktdc_ecoexpoasia_L1.json",
+      "sha256": "98481a1e9d091176121fff3541dc8e9b644cd557a0ec1347691c9367ba6615cb"
+    },
+    {
+      "bytes": 68300,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/ecoexpoasia/hktdc_ecoexpoasia_L2.csv",
+      "sha256": "3365f2eac2d68f1e189d9a570a194e79eb762bc32f6dfea93e0bd3636ddcd36c"
+    },
+    {
+      "bytes": 98996,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/ecoexpoasia/hktdc_ecoexpoasia_L2.json",
+      "sha256": "a81079785a7a63c648a9f1c6489a601c99178456645f3498009a781d74ca43d1"
+    },
+    {
+      "bytes": 66960,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/ecoexpoasia/hktdc_ecoexpoasia_L3.csv",
+      "sha256": "af2ee19c0f2e570c640195bd2dc3f8c8ef2819e7394817e123ad93722a3fab86"
+    },
+    {
+      "bytes": 148588,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/ecoexpoasia/hktdc_ecoexpoasia_L3.json",
+      "sha256": "9e7c6aa3742c72451561dab6f975ac5949d62f4bbcd785a683c626a43b595e67"
+    },
+    {
+      "bytes": 348292,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/hklightingfairae/hktdc_hklightingfairae_L1.csv",
+      "sha256": "08c31fe8bcf6459298d5f7f67b8faa12790f308a02833539dbd099bd8a1fdf8e"
+    },
+    {
+      "bytes": 443498,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/hklightingfairae/hktdc_hklightingfairae_L1.json",
+      "sha256": "5d9a3afe9bb453012ff7f4f793fdc24952cbfcd17f803f78a59a7e85e7437a6f"
+    },
+    {
+      "bytes": 469186,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/hklightingfairae/hktdc_hklightingfairae_L2.csv",
+      "sha256": "73b2aa487dd6ac0958bec266df9d3df827c12dc49696ac333f4fb7beacf68843"
+    },
+    {
+      "bytes": 665412,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/hklightingfairae/hktdc_hklightingfairae_L2.json",
+      "sha256": "fa5f9e91fe940b60ce87eb637128d510cc2998132f95f99338fe5e8fa93571f1"
+    },
+    {
+      "bytes": 621839,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/hklightingfairae/hktdc_hklightingfairae_L3.csv",
+      "sha256": "94b97ee2d230bfe0807f2487581b504365222f8e40b1517c3e12f9a56953fea1"
+    },
+    {
+      "bytes": 1751969,
+      "path": "Result/Exhibition Organizers/HKTDC/local-snapshots/2026-12-16/hklightingfairae/hktdc_hklightingfairae_L3.json",
+      "sha256": "94f7fcff6e589ffc206ab5e25ab1cf7faebe7bc70e928c4672e51b677326fc40"
+    }
+  ],
+  "local_stage_validation": {
+    "all_12_files_csv_json_equivalent": true,
+    "caveats": [
+      "Eco Expo Asia L3: 5 rows have request_error_http_500; 63 rows were not attempted because no supplier URL was available.",
+      "The local extraction timestamp was not present in the source files."
+    ],
+    "l1_l2_company_and_exhibitor_url_alignment": true,
+    "l1_l2_l3_row_counts_aligned": true,
+    "l2_l3_company_and_supplier_url_alignment": true,
+    "status_counts": {
+      "ecoexpoasia": {
+        "L2": {
+          "extracted": 267
+        },
+        "L3": {
+          "extracted": 199,
+          "not_attempted_l2_unavailable": 63,
+          "request_error_http_500": 5
+        }
+      },
+      "hklightingfairae": {
+        "L2": {
+          "extracted": 1713
+        },
+        "L3": {
+          "extracted": 1713
+        }
+      }
+    }
+  },
+  "publication_date_utc": "2026-12-16",
+  "scope": "Two existing local HKTDC event snapshots; L1/L2/L3 CSV and JSON only.",
+  "source_check": {
+    "ecoexpoasia": {
+      "id_sets_match": false,
+      "local_l1_rows": 267,
+      "page_size": 50,
+      "page_sizes": [
+        50,
+        50,
+        50,
+        50,
+        50,
+        17
+      ],
+      "pages_checked": 6,
+      "reported_total": 267,
+      "unique_local_profile_ids": 267,
+      "unique_source_exhibitorUrn_ids": 267
+    },
+    "hklightingfairae": {
+      "id_sets_match": false,
+      "last_page_rows": 13,
+      "local_l1_rows": 1713,
+      "page_size": 50,
+      "pages_checked": 35,
+      "reported_total": 1713,
+      "unique_local_profile_ids": 1713,
+      "unique_source_exhibitorUrn_ids": 1713
+    },
+    "interpretation": "Row totals match the live source totals, but local profile URL IDs do not match the live source exhibitorUrn ID sets. These artifacts are therefore published only as local snapshots, not as verified current-source coverage.",
+    "method": "Public HKTDC exhibitor-list Next.js data; HTTPS with certificate verification, no credentials, no retries."
+  },
+  "source_extraction_timestamp": "unknown",
+  "status": "PARTIAL_LOCAL_SNAPSHOT"
+}

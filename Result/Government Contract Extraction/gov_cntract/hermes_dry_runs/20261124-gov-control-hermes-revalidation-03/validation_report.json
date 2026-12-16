@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "rows": 1369,
+  "columns": [
+    "ref",
+    "department",
+    "description",
+    "awardee",
+    "award_date",
+    "sum",
+    "period",
+    "url",
+    "start",
+    "end"
+  ],
+  "exact_duplicates": 0,
+  "missing_award_dates": 80,
+  "date_min": "2007-06-01 00:00:00",
+  "date_max": "2026-11-23 00:00:00",
+  "transport_rows": 71,
+  "normalization_rejects": 0,
+  "normalization_omissions": 8,
+  "undisclosed_sum_rows": 1,
+  "format_input_rows": 1371,
+  "format_dropped_rows": 1,
+  "format_duplicates_removed": 1,
+  "max_field_length": 425,
+  "csv_size": 531382,
+  "warnings": [
+    "source omitted sum for 1 row(s); see normalization_omissions.json",
+    "formatter excluded 1 non-contract row(s); see format_dropped_rows.jsonl",
+    "formatter removed 1 exact duplicate row(s); see format_duplicate_rows.jsonl",
+    "source omitted ref in 18 Transport rows",
+    "source omitted description in 11 Transport rows",
+    "WSD consultancy source omitted award_date in 80 rows"
+  ],
+  "errors": []
+}

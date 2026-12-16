@@ -1,0 +1,5 @@
+[INIT].... → Crawl4AI 0.9.2
+[FETCH]... ↓ https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/consultancies-awarded/index.html   | ✓ | ⏱: 11.12s
+[SCRAPE].. ◆ https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/consultancies-awarded/index.html   | ✓ | ⏱: 0.20s
+[EXTRACT]. ■ https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/consultancies-awarded/index.html   | ✓ | ⏱: 0.46s
+[COMPLETE] ● https://www.cedd.gov.hk/eng/tender-notices/consultancy-agreements/consultancies-awarded/index.html   | ✓ | ⏱: 11.84s
