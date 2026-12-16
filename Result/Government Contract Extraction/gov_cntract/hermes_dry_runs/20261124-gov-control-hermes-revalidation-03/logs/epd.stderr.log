@@ -1,0 +1,110 @@
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices.html                                  | ✓ | ⏱: 15.99s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices.html                                  | ✓ | ⏱: 0.14s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices.html                                  | ✓ | ⏱: 0.35s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices.html                                  | ✓ | ⏱: 16.54s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261027a.html                        | ✓ | ⏱: 9.81s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261027a.html                        | ✓ | ⏱: 0.10s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261102a.html                        | ✓ | ⏱: 9.63s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261102a.html                        | ✓ | ⏱: 0.12s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261027a.html                        | ✓ | ⏱: 0.19s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261027a.html                        | ✓ | ⏱: 10.15s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261102a.html                        | ✓ | ⏱: 0.35s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261102a.html                        | ✓ | ⏱: 10.20s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261102b.html                        | ✓ | ⏱: 8.96s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261102b.html                        | ✓ | ⏱: 0.08s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261102b.html                        | ✓ | ⏱: 0.03s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/./notices_261102b.html                        | ✓ | ⏱: 9.12s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260116.html                           | ✓ | ⏱: 9.21s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260116.html                           | ✓ | ⏱: 0.23s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260116.html                           | ✓ | ⏱: 0.05s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260116.html                           | ✓ | ⏱: 9.59s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260123.html                           | ✓ | ⏱: 8.49s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260123.html                           | ✓ | ⏱: 0.10s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260123.html                           | ✓ | ⏱: 0.03s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260123.html                           | ✓ | ⏱: 8.67s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260306.html                           | ✓ | ⏱: 8.13s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260306.html                           | ✓ | ⏱: 0.07s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260306.html                           | ✓ | ⏱: 0.03s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260306.html                           | ✓ | ⏱: 8.26s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260327.html                           | ✓ | ⏱: 9.25s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260327.html                           | ✓ | ⏱: 0.10s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260327.html                           | ✓ | ⏱: 0.03s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260327.html                           | ✓ | ⏱: 9.43s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260422.html                           | ✓ | ⏱: 9.33s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260422.html                           | ✓ | ⏱: 0.09s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260422.html                           | ✓ | ⏱: 0.12s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260422.html                           | ✓ | ⏱: 9.70s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260529.html                           | ✓ | ⏱: 8.09s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260529.html                           | ✓ | ⏱: 0.10s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260529.html                           | ✓ | ⏱: 0.03s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260529.html                           | ✓ | ⏱: 8.30s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260615.html                           | ✓ | ⏱: 7.93s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260615.html                           | ✓ | ⏱: 0.09s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260615.html                           | ✓ | ⏱: 0.03s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260615.html                           | ✓ | ⏱: 8.09s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260618.html                           | ✓ | ⏱: 8.38s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260618.html                           | ✓ | ⏱: 0.09s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260618.html                           | ✓ | ⏱: 0.34s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260618.html                           | ✓ | ⏱: 8.87s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260812.html                           | ✓ | ⏱: 8.58s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260812.html                           | ✓ | ⏱: 0.15s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260812.html                           | ✓ | ⏱: 0.05s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260812.html                           | ✓ | ⏱: 8.86s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260818a.html                          | ✓ | ⏱: 10.62s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260818a.html                          | ✓ | ⏱: 0.14s
+[FETCH]... ↓ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260812a.html                          | ✓ | ⏱: 11.27s
+[SCRAPE].. ◆ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260812a.html                          | ✓ | ⏱: 0.15s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260818a.html                          | ✓ | ⏱: 0.16s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260818a.html                          | ✓ | ⏱: 10.99s
+[EXTRACT]. ■ https://www.epd.gov.hk/epd/english/news_events/notices/notices_260812a.html                          | ✓ | ⏱: 0.26s
+[COMPLETE] ● https://www.epd.gov.hk/epd/english/news_events/notices/notices_260812a.html                          | ✓ | ⏱: 11.75s
+[ANTIBOT]. ℹ https://www.epd.gov.hk/...es/notices_260910a.html  | Error: Proxy direct failed: Failed on navigating ACS-GOTO:
+Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.epd.gov.hk/epd/english/news_events/notices/notices_260910a.html", waiting until "domcontentloaded"
+
+[ERROR]... × https://www.epd.gov.hk/...es/notices_260910a.html  | Error: Unexpected error in _crawl_web at line 778 in _crawl_web
+(../../../../../../../../../../../mnt/HC_Volume_107270471/sgd-exhibition/space-relief/gov-contract-crawl4ai/lib/python3.14/site-packages/crawl4ai/async_crawler_strategy.py):
+Error: Failed on navigating ACS-GOTO:
+Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.epd.gov.hk/epd/english/news_events/notices/notices_260910a.html", waiting until "domcontentloaded"
+
+
+Code context:
+ 773                                   tag="GOTO",
+ 774                                   params={"url": url},
+ 775                               )
+ 776                               response = None
+ 777                           else:
+ 778 →                             raise RuntimeError(f"Failed on navigating ACS-GOTO:\n{str(e)}")
+ 779
+ 780                       # ──────────────────────────────────────────────────────────────
+ 781                       # Walk the redirect chain.  Playwright returns only the last
+ 782                       # hop, so we trace the `request.redirected_from` links until the
+ 783                       # first response that differs from the final one and surface its
+[ANTIBOT]. ℹ https://www.epd.gov.hk/...es/notices_260923a.html  | Error: Proxy direct failed: Failed on navigating ACS-GOTO:
+Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.epd.gov.hk/epd/english/news_events/notices/notices_260923a.html", waiting until "domcontentloaded"
+
+[ERROR]... × https://www.epd.gov.hk/...es/notices_260923a.html  | Error: Unexpected error in _crawl_web at line 778 in _crawl_web
+(../../../../../../../../../../../mnt/HC_Volume_107270471/sgd-exhibition/space-relief/gov-contract-crawl4ai/lib/python3.14/site-packages/crawl4ai/async_crawler_strategy.py):
+Error: Failed on navigating ACS-GOTO:
+Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://www.epd.gov.hk/epd/english/news_events/notices/notices_260923a.html", waiting until "domcontentloaded"
+
+
+Code context:
+ 773                                   tag="GOTO",
+ 774                                   params={"url": url},
+ 775                               )
+ 776                               response = None
+ 777                           else:
+ 778 →                             raise RuntimeError(f"Failed on navigating ACS-GOTO:\n{str(e)}")
+ 779
+ 780                       # ──────────────────────────────────────────────────────────────
+ 781                       # Walk the redirect chain.  Playwright returns only the last
+ 782                       # hop, so we trace the `request.redirected_from` links until the
+ 783                       # first response that differs from the final one and surface its
