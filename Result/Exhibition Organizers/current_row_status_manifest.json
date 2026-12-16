@@ -2,6 +2,8 @@
   "schema_version": 1,
   "updates": [
     {
+      "event_name": "ISPO Beijing 2027",
+      "status": "Scope Mismatch",
       "event_name": "NRF 2027: Retail's Big Show",
       "status": "Agent Extraction",
       "extracted_file_name": "NRF_2027_exhibitors.csv",
