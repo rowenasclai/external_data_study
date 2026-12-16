@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "run_started_at": "2026-12-14T10:05:07+08:00",
+  "control_sheet_source": "https://docs.google.com/spreadsheets/d/1WJHV8bBeiCJbY-zo5zFDUuYoUH_LNXPHuIqUlPqP0II/export?format=csv",
+  "cohort_rule": "exact live Status equals New at snapshot start",
+  "snapshot_header_physical_row": 4,
+  "snapshot_nonblank_data_rows": 186,
+  "snapshot_new_count": 8,
+  "cohort_sheet_rows_in_order": [183, 184, 185, 186, 187, 188, 189, 190],
+  "processed_rows": [
+    {
+      "sheet_row": 183,
+      "event_name": "PSI 2027 (European Leading Trade Show of the Promotional Products Industry)",
+      "expected_current_status": "New",
+      "official_event_url": "https://www.psi-messe.com/en-gb.html",
+      "official_directory_url": "https://www.psi-messe.com/en-gb/exhibitor-directory.html",
+      "source_observations": [
+        "Normal TLS-verified request returned HTTP 200 and page title 'Exhibitor Directory'.",
+        "The source page identifies the 12-14 January 2027 event edition.",
+        "The server response exposed edition configuration but no parseable public roster records or endpoint-reported total.",
+        "An ordinary public browser-rendering fallback could not be inspected because its CDP Page.enable operation timed out; no access-control bypass was attempted."
+      ],
+      "outcome": "For Review"
+    },
+    {
+      "sheet_row": 184,
+      "event_name": "The PPAI Expo 2027",
+      "expected_current_status": "New",
+      "official_event_url": "https://www.ppai.org/expo/",
+      "official_directory_url": "https://www.ppai.org/expo/exhibitors/",
+      "source_observations": [
+        "Normal TLS-verified request returned HTTP 200 with page title 'Exhibitor Opportunities & Sponsorships | The PPAI Expo'.",
+        "The official requested directory URL presented exhibitor opportunities and sponsorships rather than an exhibitor roster.",
+        "No source-provided company roster, stable roster IDs, or coverage total was present in the server response."
+      ],
+      "outcome": "No Exhibitor List"
+    },
+    {
+      "sheet_row": 185,
+      "event_name": "Maison&Objet Paris 2027 (Premier January)",
+      "expected_current_status": "New",
+      "official_event_url": "https://www.maison-objet.com/en/premier/exhibitors",
+      "official_directory_url": "https://www.maison-objet.com/en/premier/exhibitors",
+      "source_observations": [
+        "Normal TLS-verified request returned HTTP 200 containing an Incapsula 'Request unsuccessful' iframe rather than the public directory.",
+        "No source roster was accessed, and no challenge or access-control mechanism was bypassed."
+      ],
+      "outcome": "For Review"
+    },
+    {
+      "sheet_row": 186,
+      "event_name": "PGA Show 2027",
+      "expected_current_status": "New",
+      "official_event_url": "https://www.pgashow.com/en-us/show-info/exhibitor-list/exhibitor-details.fj%20dynamics.org-d6ba0652-eaa4-4517-aa9a-258cadb27c71.html",
+      "official_directory_url": "https://www.pgashow.com/en-us/show-info/exhibitor-list/exhibitor-details.fj%20dynamics.org-d6ba0652-eaa4-4517-aa9a-258cadb27c71.html",
+      "source_observations": [
+        "Normal TLS-verified request returned HTTP 200, title 'Exhibitor Details', and current January 2027 edition metadata.",
+        "The server response contained application configuration but no source-published exhibitor-detail fields, roster records, or coverage total for validation.",
+        "No unproven configured service or access-control mechanism was used."
+      ],
+      "outcome": "For Review"
+    }
+  ]
+}
