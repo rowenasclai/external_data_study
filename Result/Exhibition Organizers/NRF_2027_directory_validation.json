@@ -1,0 +1,14 @@
+{
+  "event": "NRF 2027: Retail's Big Show",
+  "event_url": "https://nrfbigshow.nrf.com/",
+  "directory_url": "https://nrfbigshow.nrf.com/exhibitors",
+  "checked_at_utc": "2026-12-11T20:08:20.137219+00:00",
+  "source_reported_total": null,
+  "inferred_total_from_official_embedded_collection": 1036,
+  "records_extracted": 1036,
+  "unique_exhibitor_ids": 1036,
+  "native_client_page_size": 10,
+  "native_client_pages_implied": 104,
+  "coverage_status": "complete_against_official_embedded_collection; no separately labeled source total",
+  "method": "One bounded HTTPS GET of the official NRF 2027 public directory. The HTML's React Flight payload supplied the full exhibitor array; the public client code paginates this array locally at 10 records per page. No login, cookies, hidden endpoint, browser state, or detail-page enrichment was used."
+}
