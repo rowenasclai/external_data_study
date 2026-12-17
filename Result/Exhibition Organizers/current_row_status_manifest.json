@@ -3,6 +3,12 @@
   "updates": [
     {
       "event_name": "CIBE Shenzhen Winter 2026 (China International Beauty Expo - Shenzhen)",
+      "event_name": "ISPO Beijing 2027",
+      "status": "Scope Mismatch",
+      "event_name": "NRF 2027: Retail's Big Show",
+      "status": "Agent Extraction",
+      "extracted_file_name": "NRF_2027_exhibitors.csv",
+      "event_name": "PGA Show 2027",
       "status": "For Review",
       "extracted_file_name": "",
       "expected_current_status": "New"

@@ -1,0 +1,25 @@
+{
+  "event_name": "2026 Global Tea Fair China (Shenzhen) Autumn",
+  "sheet_row": 175,
+  "event_url": "https://www.globalteafair.com/2026shenzhenteaexpo-autumn",
+  "directory_url": "https://www.globalteafair.com/2026shenzhenteaexpo-autumn",
+  "retrieved_at_utc": "2026-12-11T18:59:18Z",
+  "transport": {
+    "http_status": 200,
+    "final_url": "https://www.globalteafair.com/2026shenzhenteaexpo-autumn",
+    "page_title": "Dec.：Global Tea Fair Shenzhen Autumn | HJC Global Tea Fair",
+    "tls_verification": "enabled"
+  },
+  "edition_evidence": {
+    "visible_event_name": "2026 Global Tea Fair China (Shenzhen) Autumn",
+    "visible_dates_and_venue": "December 17-21, 2026 Shenzhen Convention and Exhibition Center (Futian)"
+  },
+  "directory_discovery": {
+    "official_page_navigation": ["For Exhibitor", "Why Exhibit", "Exhibit Category", "Exhibitor Manual"],
+    "public_roster_route_found": false,
+    "public_roster_terms_found_in_source_html": false,
+    "terms_checked": ["Exhibitor List", "Exhibitor Directory", "展商名录", "参展商"]
+  },
+  "outcome": "No Exhibitor List",
+  "rationale": "The current official event page validates the 2026 Shenzhen Autumn edition but exposes exhibitor information and a manual only; no public exhibitor roster, directory, pagination, or export was found on the official page or its visible navigation."
+}

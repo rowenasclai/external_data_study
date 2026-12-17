@@ -1,0 +1,5 @@
+[INIT].... → Crawl4AI 0.9.2
+[FETCH]... ↓ https://www.wsd.gov.hk/en/tenders-contracts-and-...ies/consultancies/award-consultancies/index.html  | ✓ | ⏱: 13.03s
+[SCRAPE].. ◆ https://www.wsd.gov.hk/en/tenders-contracts-and-...ies/consultancies/award-consultancies/index.html  | ✓ | ⏱: 0.86s
+[EXTRACT]. ■ https://www.wsd.gov.hk/en/tenders-contracts-and-...ies/consultancies/award-consultancies/index.html  | ✓ | ⏱: 0.84s
+[COMPLETE] ● https://www.wsd.gov.hk/en/tenders-contracts-and-...ies/consultancies/award-consultancies/index.html  | ✓ | ⏱: 14.80s
