@@ -1,0 +1,9 @@
+[INIT].... → Crawl4AI 0.9.2
+[FETCH]... ↓ https://www.hyd.gov.hk/en/tender_notices/contracts/awarded/index.html                                | ✓ | ⏱: 9.32s
+[SCRAPE].. ◆ https://www.hyd.gov.hk/en/tender_notices/contracts/awarded/index.html                                | ✓ | ⏱: 3.69s
+[EXTRACT]. ■ https://www.hyd.gov.hk/en/tender_notices/contracts/awarded/index.html                                | ✓ | ⏱: 0.40s
+[COMPLETE] ● https://www.hyd.gov.hk/en/tender_notices/contracts/awarded/index.html                                | ✓ | ⏱: 13.47s
+[FETCH]... ↓ https://www.hyd.gov.hk/en/tender_notices/consultancies/awarded/index.html                            | ✓ | ⏱: 6.42s
+[SCRAPE].. ◆ https://www.hyd.gov.hk/en/tender_notices/consultancies/awarded/index.html                            | ✓ | ⏱: 0.16s
+[EXTRACT]. ■ https://www.hyd.gov.hk/en/tender_notices/consultancies/awarded/index.html                            | ✓ | ⏱: 0.10s
+[COMPLETE] ● https://www.hyd.gov.hk/en/tender_notices/consultancies/awarded/index.html                            | ✓ | ⏱: 6.76s

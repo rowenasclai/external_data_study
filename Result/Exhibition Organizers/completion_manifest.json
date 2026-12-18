@@ -97,6 +97,11 @@
       "extracted_file_name": "guangzhou_design_week_2026_exhibitors.csv"
     },
     {
+      "event_name": "SIGGRAPH Asia 2026",
+      "status": "Agent Extraction",
+      "extracted_file_name": "siggraph_asia_2026_exhibitors.csv"
+    },
+    {
       "event_name": "GITEX GLOBAL 2026",
       "status": "Agent Extraction",
       "extracted_file_name": "gitex_global_2026_exhibitors.csv"
@@ -105,6 +110,16 @@
       "event_name": "The 24th Hong Kong Food Festival 2026 (with 24th HK Mega Showcase)",
       "status": "Agent Extraction",
       "extracted_file_name": "hong_kong_food_festival_2026_exhibitors.csv"
+    },
+    {
+      "event_name": "HKPCA Show 2026 (International Electronics Circuit Exhibition Shenzhen)",
+      "status": "Agent Extraction",
+      "extracted_file_name": "hkpca_show_2026_exhibitors.csv"
+    },
+    {
+      "event_name": "Taipei Building Show 2026 (38th Taipei Int'l Building, Construction & Decoration Exhibition)",
+      "status": "Agent Extraction",
+      "extracted_file_name": "taipei_building_show_2026_exhibitors.csv"
     }
   ]
 }

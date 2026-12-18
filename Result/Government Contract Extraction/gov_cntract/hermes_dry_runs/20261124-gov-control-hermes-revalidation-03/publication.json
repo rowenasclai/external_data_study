@@ -1,0 +1,11 @@
+{
+  "branch": "publish/government-hktdc-20261216",
+  "published_at_utc": "2026-12-16T02:58:20.606756+00:00",
+  "published_log_normalization": "Trimmed trailing spaces/tabs at end-of-line in copied log files only; original source logs were left unchanged.",
+  "result_csv": "gov_cntract_20261124-gov-control-hermes-revalidation-03.csv",
+  "result_csv_sha256": "8002309c1ccdc1cd08851b85aad273fdfe44087127c9f7feea65248a95092243",
+  "rows": 1369,
+  "run_id": "20261124-gov-control-hermes-revalidation-03",
+  "run_path": "Result/Government Contract Extraction/gov_cntract/hermes_dry_runs/20261124-gov-control-hermes-revalidation-03",
+  "validation_status": "PASS"
+}
