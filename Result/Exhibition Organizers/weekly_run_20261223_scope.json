@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "run_date": "2026-12-23",
+  "source": {
+    "control_sheet_csv": "https://docs.google.com/spreadsheets/d/1WJHV8bBeiCJbY-zo5zFDUuYoUH_LNXPHuIqUlPqP0II/export?format=csv",
+    "header_csv_line": 4,
+    "selection_rule": "Status exactly New at fresh run snapshot"
+  },
+  "cohort": [
+    {"sheet_row": 187, "event_name": "38th International Jewellery Tokyo (IJT 2027)", "initial_status": "New", "outcome": "For Review"},
+    {"sheet_row": 188, "event_name": "Consensus Hong Kong 2027", "initial_status": "New", "outcome": null},
+    {"sheet_row": 189, "event_name": "Spielwarenmesse 2027 (Nuremberg International Toy Fair)", "initial_status": "New", "outcome": null},
+    {"sheet_row": 190, "event_name": "Spring Fair 2027", "initial_status": "New", "outcome": null},
+    {"sheet_row": 191, "event_name": "Toy Fair 2027 (London Toy Fair)", "initial_status": "New", "outcome": null},
+    {"sheet_row": 192, "event_name": "Bett UK 2027", "initial_status": "New", "outcome": null},
+    {"sheet_row": 193, "event_name": "Première Vision Paris (January 2027)", "initial_status": "New", "outcome": null},
+    {"sheet_row": 194, "event_name": "The NAMM Show 2027", "initial_status": "New", "outcome": null},
+    {"sheet_row": 195, "event_name": "ISM Cologne 2027", "initial_status": "New", "outcome": null},
+    {"sheet_row": 196, "event_name": "ISE 2027 (Integrated Systems Europe)", "initial_status": "New", "outcome": null},
+    {"sheet_row": 197, "event_name": "MIDO 2027 (Milan Eyewear Show)", "initial_status": "New", "outcome": null},
+    {"sheet_row": 198, "event_name": "BIOFACH 2027", "initial_status": "New", "outcome": null},
+    {"sheet_row": 199, "event_name": "COSME Week TOKYO 2027", "initial_status": "New", "outcome": null},
+    {"sheet_row": 200, "event_name": "NEPCON JAPAN 2027 (41st Electronics R&D, Manufacturing and Packaging Technology Expo)", "initial_status": "New", "outcome": null}
+  ]
+}

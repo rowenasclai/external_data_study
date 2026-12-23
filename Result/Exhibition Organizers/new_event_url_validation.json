@@ -1,0 +1,17 @@
+[
+  {
+    "sheet_row": 187,
+    "event_name": "38th International Jewellery Tokyo (IJT 2027)",
+    "event_url": "https://www.ijt.jp/tokyo/en-gb.html",
+    "event_http_status": "200",
+    "event_final_url": "https://www.ijt.jp/tokyo/en-gb.html",
+    "event_page_title": "IJT (International Jewellery Tokyo) | Japan's Largest Jewellery Trade Show",
+    "directory_url": "https://lp.rxjapan.jp/content/dam/sitebuilder/rxjp/rx-japan/doc/26/11/ijt27_en_exhibitorlist.pdf",
+    "directory_http_status": "200",
+    "directory_final_url": "https://lp.rxjapan.jp/content/dam/sitebuilder/rxjp/rx-japan/doc/26/11/ijt27_en_exhibitorlist.pdf",
+    "directory_page_title": "Exhibitor List PDF",
+    "directory_listing_terms_present": "True",
+    "directory_error": "",
+    "review_flags": "official_page_states_520_exhibitors; official_pdf_has_356_unique_names_as_of_2026-11-06; insufficient_coverage_for_complete_roster"
+  }
+]
