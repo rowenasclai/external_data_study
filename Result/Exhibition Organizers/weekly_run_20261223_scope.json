@@ -8,7 +8,7 @@
   },
   "cohort": [
     {"sheet_row": 187, "event_name": "38th International Jewellery Tokyo (IJT 2027)", "initial_status": "New", "outcome": "For Review"},
-    {"sheet_row": 188, "event_name": "Consensus Hong Kong 2027", "initial_status": "New", "outcome": null},
+    {"sheet_row": 188, "event_name": "Consensus Hong Kong 2027", "initial_status": "New", "outcome": "No Exhibitor List"},
     {"sheet_row": 189, "event_name": "Spielwarenmesse 2027 (Nuremberg International Toy Fair)", "initial_status": "New", "outcome": null},
     {"sheet_row": 190, "event_name": "Spring Fair 2027", "initial_status": "New", "outcome": null},
     {"sheet_row": 191, "event_name": "Toy Fair 2027 (London Toy Fair)", "initial_status": "New", "outcome": null},

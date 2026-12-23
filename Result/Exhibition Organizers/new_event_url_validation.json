@@ -13,5 +13,20 @@
     "directory_listing_terms_present": "True",
     "directory_error": "",
     "review_flags": "official_page_states_520_exhibitors; official_pdf_has_356_unique_names_as_of_2026-11-06; insufficient_coverage_for_complete_roster"
+  },
+  {
+    "sheet_row": 188,
+    "event_name": "Consensus Hong Kong 2027",
+    "event_url": "https://consensus-hongkong.coindesk.com/become-a-sponsor/",
+    "event_http_status": "200",
+    "event_final_url": "https://consensus-hongkong.coindesk.com/become-a-sponsor/",
+    "event_page_title": "Sponsor Consensus Hong Kong 2027 | APAC Digital Assets & AI Conference Sponsorship",
+    "directory_url": "https://consensus-hongkong.coindesk.com/sponsors/",
+    "directory_http_status": "200",
+    "directory_final_url": "https://consensus-hongkong.coindesk.com/sponsors/",
+    "directory_page_title": "Consensus Hong Kong 2027 Sponsors | Feb. 1-3, Hong Kong | CoinDesk",
+    "directory_listing_terms_present": "False",
+    "directory_error": "",
+    "review_flags": "official_sponsor_listing_is_not_exhibitor_roster; no_public_exhibitor_directory_or_total"
   }
 ]

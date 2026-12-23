@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "event_name": "Consensus Hong Kong 2027",
+  "sheet_row": 188,
+  "expected_current_status": "New",
+  "outcome": "No Exhibitor List",
+  "official_event_url": "https://consensus-hongkong.coindesk.com/become-a-sponsor/",
+  "official_directory_url": "https://consensus-hongkong.coindesk.com/sponsors/",
+  "source_observations": [
+    "The official sponsor page returned HTTP 200 over verified TLS and identifies Consensus Hong Kong 2027.",
+    "Its public navigation exposes a 2027 Sponsors page, which returned HTTP 200 and explicitly describes confirmed sponsors for the February 1–3 Hong Kong event.",
+    "Neither official page exposes an exhibitor directory, exhibitor search, exhibitor total, booth roster, or other source-published exhibitor roster contract.",
+    "The sponsor listing was not relabelled as an exhibitor roster, and no form submission, login, CAPTCHA, or unproven endpoint was used."
+  ],
+  "reason": "Official source checks found a sponsor listing but no public exhibitor roster for Consensus Hong Kong 2027."
+}
